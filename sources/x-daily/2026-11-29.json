@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-29",
+  "picked": {
+    "url": "https://x.com/rauchg/status/2126416223592473046",
+    "author": "@rauchg",
+    "category": "frontend",
+    "likes": 6889, "reposts": 759, "replies": 315, "bookmarks": 5712, "views": 404638,
+    "raw": 21091, "R": 1, "S": 0.6, "score": 12655,
+    "cluster": ["https://x.com/konarkmodi/status/2126462416426815848 (LLM in a browser tab, inspired by unkernel.dev)", "https://x.com/twtayaan/status/2126564999988424979 (tabc: Docker in a browser tab, related, unverified)"],
+    "note": "unkernel: Linux 7.x compiled to one wasm module, boots Alpine/Debian to a shell in under a second, ~10 MB download, unmodified aarch64 binaries on the kwemu emulator, needs JSPI. Built by Pooya Parsa (@_pi0_). Verified on docs.unkernel.dev and github.com/pithings/unkernel. S 0.6 because Rauch shared it, not the author; author credited.",
+    "postId": "x261129",
+    "publishAt": "2026-11-29T12:00:00+05:30",
+    "primary": "https://docs.unkernel.dev/"
+  },
+  "reserve": [
+    {"url": "https://x.com/superalesha/status/2126420450737610808", "author": "@superalesha", "category": "ai", "likes": 7013, "reposts": 898, "replies": 351, "bookmarks": 4994, "raw": 20201, "R": 0.6, "S": 1, "score": 12121, "note": "74 KB hypervisor with a 2B LLM in Ring -1 that patches a kernel panic live. Author's own demo; claim not independently verified, OS-level rather than student-facing."},
+    {"url": "https://x.com/diegohaz/status/2126399656791822658", "author": "@diegohaz", "category": "frontend", "likes": 2481, "reposts": 141, "replies": 43, "bookmarks": 3300, "raw": 9535, "R": 1, "S": 1, "score": 9535, "note": "CSS for pill buttons: rounded ends steal space and push the icon off-center. First-party, strong nugget angle."},
+    {"url": "https://x.com/_mohansolo/status/2126383370091556884", "author": "@_mohansolo", "category": "ai", "likes": 5371, "reposts": 275, "replies": 710, "bookmarks": 328, "raw": 9417, "R": 1, "S": 1, "score": 9417, "note": "Antigravity release: 15% fewer approvals in Auto mode, native GitHub integrations. Product update, needs changelog check."},
+    {"url": "https://x.com/loktar00/status/2126489284735819986", "author": "@loktar00", "category": "devs", "likes": 2495, "reposts": 546, "replies": 94, "bookmarks": 2142, "raw": 8247, "R": 0.6, "S": 0.6, "score": 2969, "note": "Researcher @Root0ne claims 5 GGUF models on Hugging Face hid malware (2,428 downloads). Rewrite; find the primary report before use."}
+  ],
+  "skipped": [
+    {"url": "https://x.com/FreyaResearch07/status/2126385802695561716", "reason": "NYT/Anthropic funding claim via ZeroHedge: politics/rumour."},
+    {"url": "https://x.com/morbianai/status/2126391138433270106", "reason": "GTA 6 off-topic magnet."},
+    {"url": "https://x.com/rileybrown/status/2126431351914233943", "reason": "Product launch for video editing; low audience fit."},
+    {"url": "https://x.com/Kalshi/status/2126451502034067960", "reason": "OpenAI sues Apple: markets account, legal story, not student-actionable."}
+  ]
+}

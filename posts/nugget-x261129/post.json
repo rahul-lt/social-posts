@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-11-29T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "A real Linux kernel now boots inside a browser tab.\n\nWhat happened: Guillermo Rauch (@rauchg) shared unkernel.dev yesterday, and 6,800+ people liked it. The project is built by Pooya Parsa (@_pi0_). Its docs say it is Linux 7.x compiled to a single WebAssembly module. It boots Alpine or Debian to a shell in under a second after a download of about 10 MB, with no server and nothing to install. Unmodified arm64 Linux programs run on a small CPU emulator.\n\nWhy it matters for you: WebAssembly (wasm) lets the browser run code that was never written in JavaScript, like the C of the Linux kernel. JavaScript still drives the page, and wasm does the heavy work.\n\nThe docs are honest about the limits too: CPU-heavy programs are \"well behind native\".\n\nTakeaway: If an interviewer asks \"JavaScript or WebAssembly?\", the answer is not either-or. Know what each one is good at.\n\nWould you try running a Linux terminal inside a tab?\n\nSource: https://x.com/rauchg/status/2126416223592473046 and https://docs.unkernel.dev/\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "Someone compiled a real Linux kernel to WebAssembly. It boots to a shell inside a browser tab in under a second.\n\nThe lesson: [[WebAssembly lets the browser run code]] that was never written in JavaScript. JavaScript still runs the page.",
+  "title": "Nugget X261129"
+}
