@@ -2940,17 +2940,38 @@
     "id": "n201",
     "day": 9,
     "slot": "19:30",
-    "style": "ours",
-    "theme": "light",
-    "pillar": "career",
-    "format": "question",
+    "style": "piyush",
+    "theme": "navy",
+    "pillar": "frontend",
+    "format": "code-review",
     "card": {
-      "text": "You have an offer from a big IT company. Joining date: \"to be confirmed\".\n\nPick one:\nA) Wait for the joining letter\nB) Join a smaller company now, for less money\n\n[[What would you do?]]"
+      "title": "Click the trash icon.\nWhy is nothing deleted?",
+      "panels": [
+        {
+          "tone": "bad",
+          "label": "AI-generated",
+          "file": "CartItem.jsx",
+          "hl": [
+            3
+          ],
+          "code": "const remove = (e) =>\n  onRemove(\n    e.target.dataset.id\n  );\n// icon clicked: undefined"
+        },
+        {
+          "tone": "good",
+          "label": "What I'd merge",
+          "file": "CartItem.jsx",
+          "hl": [
+            3
+          ],
+          "code": "const remove = (e) =>\n  onRemove(\n    e.currentTarget.dataset.id\n  );\n// always the button: \"42\""
+        }
+      ],
+      "note": "[[currentTarget]] is where the handler sits. target is whatever got clicked."
     },
-    "caption": "Both are common choices, and neither is wrong.\n\nWaiting keeps the bigger brand and the offer you already worked hard for. The catch: joining dates can slip by months, and those months show up as a gap on your resume.\n\nJoining now means you start learning on real work immediately and earn while you wait. The catch: if the big company's letter arrives later, you have to choose again, and leaving a job after a few months has its own cost.\n\nWhatever you pick, keep building and interviewing during the wait.\n\nIf your joining was delayed, what did you do?",
+    "caption": "The AI built a cart with a trash icon on every row. Click the edge of the button and the item goes. Click the icon itself and nothing happens.\n\nLook at the card. e.target is the element the click actually landed on. With an icon inside the button, that's the <svg> or one of its paths, and they have no data-id. So onRemove gets undefined.\n\ne.currentTarget is the element the handler is attached to: the button, every time.\n\nSimpler still in React: skip the data attribute and pass the id, onClick={() => onRemove(item.id)}.\n\nSource: MDN, Event.currentTarget.",
     "publishAt": "2026-12-02T19:30:00+05:30",
-    "hookFamily": "pick-one",
-    "why": "Rules 13-14: first-offer timing dilemma many freshers face now; second career post of the Nov 30 week (rule 14: max 3/week).",
+    "hookFamily": "ai-built",
+    "why": "2026-11-30 review: career questions flopped (4 of last 5 under 1.4k), rewritten to a code-review card (top format; n188 157k, n192 39k). New bug, verified in node/Chromium.",
     "planId": "p026"
   },
   {
@@ -3132,17 +3153,38 @@
     "id": "n207",
     "day": 11,
     "slot": "19:30",
-    "style": "ours",
-    "theme": "light",
-    "pillar": "career",
-    "format": "question",
+    "style": "piyush",
+    "theme": "navy",
+    "pillar": "frontend",
+    "format": "code-review",
     "card": {
-      "text": "Final year. Pick one:\n\nA) Freelance full-time: ₹60K in a good month, ₹0 in a bad one\nB) A ₹5 LPA job with a team and a senior to learn from\n\n[[Which one, and why?]]"
+      "title": "Sort by price, low to high.\nWhy is ₹1,299 before ₹500?",
+      "panels": [
+        {
+          "tone": "bad",
+          "label": "Common answer",
+          "file": "ProductList.jsx",
+          "hl": [
+            2
+          ],
+          "code": "const prices = [500, 1299, 99];\nprices.sort();\n// [1299, 500, 99]"
+        },
+        {
+          "tone": "good",
+          "label": "What gets you selected",
+          "file": "ProductList.jsx",
+          "hl": [
+            2
+          ],
+          "code": "const prices = [500, 1299, 99];\nprices.sort((a, b) => a - b);\n// [99, 500, 1299]"
+        }
+      ],
+      "note": "With no compare function, sort() compares [[as strings]]."
     },
-    "caption": "Both paths get people hired later. They teach very different things.\n\nFreelancing teaches you clients, deadlines, pricing and shipping on your own. The catch: no code review, no senior to learn from, and income that changes every month.\n\nA first job teaches you how a real codebase, a team and production work. The catch: slower money and less say in what you build.\n\nSome people do both: a job, plus one small client on weekends.\n\nWhat would you pick, and what decides it for you: money, learning or freedom?",
+    "caption": "Call sort() with no arguments in your machine coding round and the interviewer will ask why ₹1,299 is cheaper than ₹500.\n\nLook at the card. Without a compare function, sort() turns every value into a string and compares them character by character. \"1299\" comes before \"500\" because \"1\" comes before \"5\". \"99\" lands last.\n\nPass a compare function: (a, b) => a - b for low to high, b - a for high to low. A negative result puts a first.\n\nIt's one of the most common output questions in frontend rounds, because the code looks finished.\n\nSource: MDN, Array.prototype.sort().",
     "publishAt": "2026-12-04T19:30:00+05:30",
-    "hookFamily": "career-dilemma",
-    "why": "Rules 13-15: two named paths with a real trade-off (n147 34,650 / n64 3,563 shape); freelancing not run before.",
+    "hookFamily": "interview-round",
+    "why": "2026-11-30 review: career questions flopped (4 of last 5 under 1.4k), rewritten to a code-review card (top format; n188 157k, n192 39k). New bug, verified in node/Chromium.",
     "planId": "p032"
   },
   {
@@ -3512,17 +3554,39 @@
     "id": "n219",
     "day": 15,
     "slot": "19:30",
-    "style": "ours",
-    "theme": "light",
-    "pillar": "career",
-    "format": "question",
+    "style": "piyush",
+    "theme": "navy",
+    "pillar": "frontend",
+    "format": "code-review",
     "card": {
-      "text": "Six months and ₹40,000. Pick one:\n\nA) A paid certification course with \"placement assistance\"\nB) Keep the money. Build and deploy 2 real projects.\n\n[[Which one, and why?]]"
+      "title": "Click Read more.\nWhy does the page jump to the top?",
+      "panels": [
+        {
+          "tone": "bad",
+          "label": "AI-generated",
+          "file": "Review.jsx",
+          "hl": [
+            1
+          ],
+          "code": "<a href=\"#\" onClick={expand}>\n  Read more\n</a>"
+        },
+        {
+          "tone": "good",
+          "label": "What I'd merge",
+          "file": "Review.jsx",
+          "hl": [
+            1,
+            2
+          ],
+          "code": "<button\n  type=\"button\"\n  onClick={expand}\n>\n  Read more\n</button>"
+        }
+      ],
+      "note": "href=\"#\" is a link to [[the top of the page]]."
     },
-    "caption": "Both paths get people hired. They prove different things to a recruiter.\n\nA course gives you structure, deadlines and sometimes a mentor. The catch: thousands of people hold the same certificate, and \"placement assistance\" can mean very different things. Ask for the placement numbers in writing.\n\nTwo deployed projects show what you can build, and give you something real to talk about in every interview. The catch: nobody keeps you on track, and many people stop halfway.\n\nWhat would you pick? And if you did take a course, did it help in interviews?",
+    "caption": "The AI built expandable reviews with a Read more link. Scroll to the 20th review, click it, and you're back at the top of the page.\n\nLook at the card. href=\"#\" is a real link to an empty fragment, and following it scrolls to the top. Your handler runs and the review expands, then the browser follows the link anyway.\n\nIf it doesn't go anywhere, it isn't a link. Use <button type=\"button\">. You get keyboard support, the right role for screen readers, and no jump.\n\ne.preventDefault() stops the jump too, but it leaves a fake link behind.\n\nSource: MDN, The Anchor element (onclick events).",
     "publishAt": "2026-12-08T19:30:00+05:30",
-    "hookFamily": "career-dilemma",
-    "why": "Rules 13-15: new dilemma (paid certification vs portfolio), concrete money and time, balanced opener.",
+    "hookFamily": "ai-built",
+    "why": "2026-11-30 review: career questions flopped (4 of last 5 under 1.4k), rewritten to a code-review card (top format; n188 157k, n192 39k). New bug, verified in node/Chromium.",
     "planId": "p044"
   },
   {
@@ -3700,17 +3764,39 @@
     "id": "n225",
     "day": 17,
     "slot": "19:30",
-    "style": "ours",
-    "theme": "light",
-    "pillar": "career",
-    "format": "question",
+    "style": "piyush",
+    "theme": "navy",
+    "pillar": "frontend",
+    "format": "code-review",
     "card": {
-      "text": "First offer. Pick one:\n\nA) ₹4.5 LPA at a big MNC, 2-year bond, ₹2 lakh to leave early\nB) ₹4 LPA at a 60-person company, no bond\n\n[[Which one, and why?]]"
+      "title": "Show a 5-star rating.\nWhy are there no stars?",
+      "panels": [
+        {
+          "tone": "bad",
+          "label": "Common answer",
+          "file": "Rating.jsx",
+          "hl": [
+            1
+          ],
+          "code": "{Array(5).map((_, i) => (\n  <Star key={i} />\n))}\n// renders nothing"
+        },
+        {
+          "tone": "good",
+          "label": "What gets you selected",
+          "file": "Rating.jsx",
+          "hl": [
+            1,
+            2
+          ],
+          "code": "{Array.from(\n  { length: 5 },\n  (_, i) => <Star key={i} />\n)}\n// 5 stars"
+        }
+      ],
+      "note": "Array(5) has 5 [[empty slots]]. map skips them."
     },
-    "caption": "Both paths get people hired, and both are common first jobs.\n\nThe MNC gives you a known name on your resume, structured training and a stable first two years. The catch: if a better offer or a project you hate comes along, leaving costs you money. Read the bond before you sign: the amount, when it applies, and what happens if you sit on the bench.\n\nThe smaller company pays a little less but lets you move when you're ready. The catch: less formal training, and less of a safety net if things go wrong.\n\nWhich would you sign, and would the bond amount change your answer?",
+    "caption": "Build a star rating with Array(5).map in your machine coding round and the interviewer will ask where the stars went.\n\nLook at the card. Array(5) creates an array with length 5 and no elements, just five empty slots. map skips empty slots, so the callback never runs and you get back five empty slots again. React renders nothing for them.\n\nArray.from({ length: 5 }, fn) creates the elements and calls fn for each one. [...Array(5)].map(...) works too, because spreading turns the slots into undefined.\n\nforEach and filter skip empty slots the same way.\n\nSource: MDN, Array() constructor; MDN, Sparse arrays.",
     "publishAt": "2026-12-10T19:30:00+05:30",
-    "hookFamily": "career-dilemma",
-    "why": "Rules 13-15: new dilemma (MNC with a 2-year bond vs smaller company without), Indian first-offer context like n64 (3,563).",
+    "hookFamily": "interview-round",
+    "why": "2026-11-30 review: career questions flopped (4 of last 5 under 1.4k), rewritten to a code-review card (top format; n188 157k, n192 39k). New bug, verified in node/Chromium.",
     "planId": "p050"
   },
   {
@@ -4006,17 +4092,39 @@
     "id": "n234",
     "day": 20,
     "slot": "19:30",
-    "style": "ours",
-    "theme": "light",
-    "pillar": "career",
-    "format": "question",
+    "style": "piyush",
+    "theme": "navy",
+    "pillar": "frontend",
+    "format": "code-review",
     "card": {
-      "text": "Final year. You have a ₹6 LPA offer.\nPick one:\n\nA) Join now and learn on the job\nB) Do an MTech or MS first, start 2 years later\n\n[[Which one, and why?]]"
+      "title": "Untick \"Send me offers\".\nWhy do the emails keep coming?",
+      "panels": [
+        {
+          "tone": "bad",
+          "label": "AI-generated",
+          "file": "Preferences.jsx",
+          "hl": [
+            3
+          ],
+          "code": "<input type=\"checkbox\"\n  onChange={(e) =>\n    setOffers(e.target.value)}\n/>\n// \"on\", ticked or not"
+        },
+        {
+          "tone": "good",
+          "label": "What I'd merge",
+          "file": "Preferences.jsx",
+          "hl": [
+            2,
+            4
+          ],
+          "code": "<input type=\"checkbox\"\n  checked={offers}\n  onChange={(e) =>\n    setOffers(e.target.checked)}\n/>"
+        }
+      ],
+      "note": "A checkbox's [[value]] is always \"on\". Read checked."
     },
-    "caption": "Both paths get people hired. They pay off at different times.\n\nJoining now gives you 2 years of real experience, a salary, and in most frontend hiring, experience is what gets asked about. The catch: going back to study is harder once you're earning.\n\nAn MTech or MS fits if you want research, ML, or roles where the degree is the filter. A good GATE score can also open PSU jobs. The catch: 2 years without a salary (an MS abroad often means a loan too), and a job market that has moved by the time you're back.\n\nWhat would you pick, and which role are you aiming for?",
+    "caption": "The AI built the email preferences page. Untick \"Send me offers\", save, and the offers keep coming. The box looks unticked. The saved value says \"on\".\n\nLook at the card. A checkbox's value is the string the form sends when it's ticked. With no value attribute it's \"on\", and it stays \"on\" whether the box is ticked or not.\n\nThe state you want is e.target.checked, a real true or false. Pass checked={offers} as well, so the box always shows what you saved.\n\nUsers who opted out and still get mail press \"Report spam\", and that hurts every email you send.\n\nSource: MDN, <input type=\"checkbox\">.",
     "publishAt": "2026-12-13T19:30:00+05:30",
-    "hookFamily": "career-dilemma",
-    "why": "Rules 13-15: new dilemma (MTech/MS vs working now), timed for Sunday evening; 3rd and last career question of the Dec 7-13 week (max 3/week).",
+    "hookFamily": "ai-built",
+    "why": "2026-11-30 review: career questions flopped (4 of last 5 under 1.4k), rewritten to a code-review card (top format; n188 157k, n192 39k). New bug, verified in node/Chromium.",
     "planId": "p059"
   },
   {
@@ -4101,17 +4209,38 @@
     "id": "n237",
     "day": 21,
     "slot": "19:30",
-    "style": "ours",
-    "theme": "light",
-    "pillar": "career",
-    "format": "question",
+    "style": "piyush",
+    "theme": "navy",
+    "pillar": "frontend",
+    "format": "code-review",
     "card": {
-      "text": "First year at work. Weekends free. Pick one:\n\nA) Build a side project of your own\nB) Pick up backend or DevOps tickets at work\n\n[[Which one, and why?]]"
+      "title": "Paste a phone number with spaces.\nWhy does it still fail?",
+      "panels": [
+        {
+          "tone": "bad",
+          "label": "Common answer",
+          "file": "PhoneField.jsx",
+          "hl": [
+            2
+          ],
+          "code": "const phone =\n  input.replace(' ', '');\n// '98 76 54 32 10'\n// → '9876 54 32 10'"
+        },
+        {
+          "tone": "good",
+          "label": "What gets you selected",
+          "file": "PhoneField.jsx",
+          "hl": [
+            2
+          ],
+          "code": "const phone =\n  input.replaceAll(' ', '');\n// '98 76 54 32 10'\n// → '9876543210'"
+        }
+      ],
+      "note": "replace() with a string changes [[only the first match]]."
     },
-    "caption": "Both paths get people hired. They build different kinds of proof.\n\nA side project is fully yours. You choose the stack, you can demo it in any interview, and no client deadline can kill it. But it rarely meets real traffic, real users or a strict code review.\n\nA second skill at work comes with a reviewer, production data and a senior to ask. It shows up in your appraisal. But it's tied to your company's stack, and you can't link it on your resume.\n\nWhat would you pick, and what's driving it: your next switch, or what you want to get good at?",
+    "caption": "Strip spaces with replace(' ', '') in your machine coding round and the interviewer will paste 98 76 54 32 10 into your form.\n\nLook at the card. When the pattern is a string, replace() changes only the first match. One space goes, three stay, and your 10-digit check fails on a valid number.\n\nreplaceAll(' ', '') removes every one. To strip tabs and other whitespace too, use a global regex: input.replace(/\\s/g, '').\n\nPeople paste numbers from contacts and chats in every format, so test with spaces, dashes and +91 as well.\n\nSource: MDN, String.prototype.replace(); MDN, String.prototype.replaceAll().",
     "publishAt": "2026-12-14T19:30:00+05:30",
-    "hookFamily": "career-dilemma",
-    "why": "Rules 13-15: n147/n64 shape (two named paths, balanced opener); new dilemma not run before.",
+    "hookFamily": "interview-round",
+    "why": "2026-11-30 review: career questions flopped (4 of last 5 under 1.4k), rewritten to a code-review card (top format; n188 157k, n192 39k). New bug, verified in node/Chromium.",
     "planId": "p062"
   },
   {

@@ -3,7 +3,7 @@
   "platforms": [
     "linkedin"
   ],
-  "caption": "Both are common choices, and neither is wrong.\n\nWaiting keeps the bigger brand and the offer you already worked hard for. The catch: joining dates can slip by months, and those months show up as a gap on your resume.\n\nJoining now means you start learning on real work immediately and earn while you wait. The catch: if the big company's letter arrives later, you have to choose again, and leaving a job after a few months has its own cost.\n\nWhatever you pick, keep building and interviewing during the wait.\n\nIf your joining was delayed, what did you do?\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
-  "altText": "You have an offer from a big IT company. Joining date: \"to be confirmed\".\n\nPick one:\nA) Wait for the joining letter\nB) Join a smaller company now, for less money\n\n[[What would you do?]]",
+  "caption": "The AI built a cart with a trash icon on every row. Click the edge of the button and the item goes. Click the icon itself and nothing happens.\n\nLook at the card. e.target is the element the click actually landed on. With an icon inside the button, that's the <svg> or one of its paths, and they have no data-id. So onRemove gets undefined.\n\ne.currentTarget is the element the handler is attached to: the button, every time.\n\nSimpler still in React: skip the data attribute and pass the id, onClick={() => onRemove(item.id)}.\n\nSource: MDN, Event.currentTarget.\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "",
   "title": "Nugget N201"
 }

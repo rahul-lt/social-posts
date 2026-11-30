@@ -3,7 +3,7 @@
   "platforms": [
     "linkedin"
   ],
-  "caption": "Both paths get people hired later. They teach very different things.\n\nFreelancing teaches you clients, deadlines, pricing and shipping on your own. The catch: no code review, no senior to learn from, and income that changes every month.\n\nA first job teaches you how a real codebase, a team and production work. The catch: slower money and less say in what you build.\n\nSome people do both: a job, plus one small client on weekends.\n\nWhat would you pick, and what decides it for you: money, learning or freedom?\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
-  "altText": "Final year. Pick one:\n\nA) Freelance full-time: ₹60K in a good month, ₹0 in a bad one\nB) A ₹5 LPA job with a team and a senior to learn from\n\n[[Which one, and why?]]",
+  "caption": "Call sort() with no arguments in your machine coding round and the interviewer will ask why ₹1,299 is cheaper than ₹500.\n\nLook at the card. Without a compare function, sort() turns every value into a string and compares them character by character. \"1299\" comes before \"500\" because \"1\" comes before \"5\". \"99\" lands last.\n\nPass a compare function: (a, b) => a - b for low to high, b - a for high to low. A negative result puts a first.\n\nIt's one of the most common output questions in frontend rounds, because the code looks finished.\n\nSource: MDN, Array.prototype.sort().\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "",
   "title": "Nugget N207"
 }

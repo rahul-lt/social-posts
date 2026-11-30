@@ -3,7 +3,7 @@
   "platforms": [
     "linkedin"
   ],
-  "caption": "Both paths get people hired, and both are common first jobs.\n\nThe MNC gives you a known name on your resume, structured training and a stable first two years. The catch: if a better offer or a project you hate comes along, leaving costs you money. Read the bond before you sign: the amount, when it applies, and what happens if you sit on the bench.\n\nThe smaller company pays a little less but lets you move when you're ready. The catch: less formal training, and less of a safety net if things go wrong.\n\nWhich would you sign, and would the bond amount change your answer?\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
-  "altText": "First offer. Pick one:\n\nA) ₹4.5 LPA at a big MNC, 2-year bond, ₹2 lakh to leave early\nB) ₹4 LPA at a 60-person company, no bond\n\n[[Which one, and why?]]",
+  "caption": "Build a star rating with Array(5).map in your machine coding round and the interviewer will ask where the stars went.\n\nLook at the card. Array(5) creates an array with length 5 and no elements, just five empty slots. map skips empty slots, so the callback never runs and you get back five empty slots again. React renders nothing for them.\n\nArray.from({ length: 5 }, fn) creates the elements and calls fn for each one. [...Array(5)].map(...) works too, because spreading turns the slots into undefined.\n\nforEach and filter skip empty slots the same way.\n\nSource: MDN, Array() constructor; MDN, Sparse arrays.\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "",
   "title": "Nugget N225"
 }

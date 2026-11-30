@@ -3,7 +3,7 @@
   "platforms": [
     "linkedin"
   ],
-  "caption": "Both paths get people hired. They pay off at different times.\n\nJoining now gives you 2 years of real experience, a salary, and in most frontend hiring, experience is what gets asked about. The catch: going back to study is harder once you're earning.\n\nAn MTech or MS fits if you want research, ML, or roles where the degree is the filter. A good GATE score can also open PSU jobs. The catch: 2 years without a salary (an MS abroad often means a loan too), and a job market that has moved by the time you're back.\n\nWhat would you pick, and which role are you aiming for?\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
-  "altText": "Final year. You have a ₹6 LPA offer.\nPick one:\n\nA) Join now and learn on the job\nB) Do an MTech or MS first, start 2 years later\n\n[[Which one, and why?]]",
+  "caption": "The AI built the email preferences page. Untick \"Send me offers\", save, and the offers keep coming. The box looks unticked. The saved value says \"on\".\n\nLook at the card. A checkbox's value is the string the form sends when it's ticked. With no value attribute it's \"on\", and it stays \"on\" whether the box is ticked or not.\n\nThe state you want is e.target.checked, a real true or false. Pass checked={offers} as well, so the box always shows what you saved.\n\nUsers who opted out and still get mail press \"Report spam\", and that hurts every email you send.\n\nSource: MDN, <input type=\"checkbox\">.\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "",
   "title": "Nugget N234"
 }

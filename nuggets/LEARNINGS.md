@@ -58,6 +58,17 @@ The `tech-nugget` skill reads this file before writing anything. Update it after
 
 Updated by the skill after each review round. Newest first.
 
+- 2026-11-30, weekly analytics review (`plans/reviews/2026-11-30.md`, 28d top 50, floor 215).
+  - Career "pick one" questions flopped: n159 411, n171 <215, n178 1,317, n184 <215 (n147 the only winner).
+    → Rule: no new career questions until one clears 5k again; n201/n207/n219/n225/n234/n237 rewritten as
+    code-review cards at 19:30. Evening slot = code-review card or leak self-check that names an attack.
+  - Fri 23:30 to Sun 07:00: 6 of 6 posts above 10k (n188 OTP 157k, x261128 90k, n190 40k, n192 39k, n189 15k,
+    n191 11k). Weekday 07:00 interview cards: 4 of 4 under 500 (n177, n180, n183, n186).
+    → Rule: strongest topic of the week goes Fri 23:30 / Sat 07:00 / Sun 07:00; weekday mornings get the rest.
+  - x-news: weekend 90k and 32k, weekday <215 twice. → Keep daily, but don't judge it on weekday numbers.
+  - "The AI built..." at 23:30 stays the top hook (157k, 11k, 6.3k). Phone-visible symptoms (OTP autofill, empty
+    cart, 0 on page) keep beating language trivia.
+
 - 2026-10-14, round 1 (11 of 60 voted: 10 agree, 1 disagree, 0 discard).
   - Design, 3 notes: code text too small to read. Design, 2 notes: top and bottom space much bigger than the
     sides. Both marked "applicable to all".

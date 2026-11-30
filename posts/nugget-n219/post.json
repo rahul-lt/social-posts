@@ -3,7 +3,7 @@
   "platforms": [
     "linkedin"
   ],
-  "caption": "Both paths get people hired. They prove different things to a recruiter.\n\nA course gives you structure, deadlines and sometimes a mentor. The catch: thousands of people hold the same certificate, and \"placement assistance\" can mean very different things. Ask for the placement numbers in writing.\n\nTwo deployed projects show what you can build, and give you something real to talk about in every interview. The catch: nobody keeps you on track, and many people stop halfway.\n\nWhat would you pick? And if you did take a course, did it help in interviews?\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
-  "altText": "Six months and ₹40,000. Pick one:\n\nA) A paid certification course with \"placement assistance\"\nB) Keep the money. Build and deploy 2 real projects.\n\n[[Which one, and why?]]",
+  "caption": "The AI built expandable reviews with a Read more link. Scroll to the 20th review, click it, and you're back at the top of the page.\n\nLook at the card. href=\"#\" is a real link to an empty fragment, and following it scrolls to the top. Your handler runs and the review expands, then the browser follows the link anyway.\n\nIf it doesn't go anywhere, it isn't a link. Use <button type=\"button\">. You get keyboard support, the right role for screen readers, and no jump.\n\ne.preventDefault() stops the jump too, but it leaves a fake link behind.\n\nSource: MDN, The Anchor element (onclick events).\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "",
   "title": "Nugget N219"
 }
