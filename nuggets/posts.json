@@ -5041,5 +5041,24 @@
       "primary": "https://docs.unkernel.dev/",
       "author": "@rauchg"
     }
+  },
+  {
+    "id": "x261130",
+    "day": 0,
+    "slot": "12:00",
+    "style": "ours",
+    "theme": "light",
+    "pillar": "news",
+    "format": "x-news",
+    "card": {
+      "text": "A post telling developers their AI prompts should \"feel a little delusional\" was saved 21,000+ times yesterday.\n\nThe lesson: a big ask only works when you can [[check the answer]]. Tests decide if \"100x faster, nothing broken\" is true."
+    },
+    "caption": "A post about writing bigger prompts for AI coding agents was saved 21,000+ times on X yesterday.\n\nWhat happened: Lauren (@poteto) wrote that \"your prompts should feel a little delusional\". Her examples: make this 100x faster, delete half the codebase without breaking anything, turn every bug ever fixed into a property test, and find the hidden invariants and prove them. It got 28,000+ likes and 2.4M views.\n\nWhy it matters for you: Every one of those asks needs a way to check the result. \"Without breaking anything\" only means something if tests can tell you what broke. A property test checks a rule over many random inputs, like \"sorting never changes the length of a list\", instead of one hand-picked case.\n\nTakeaway: Before you hand an agent something big, write the check first. In interviews, \"how would you know it works?\" follows almost every answer.\n\nWhat is the biggest thing you have asked an AI to do in your code?\n\nSource: https://x.com/poteto/status/2126754224843473374",
+    "publishAt": "2026-11-30T12:00:00+05:30",
+    "source": {
+      "tweet": "https://x.com/poteto/status/2126754224843473374",
+      "primary": "https://x.com/poteto/status/2126754224843473374",
+      "author": "@poteto"
+    }
   }
 ]
