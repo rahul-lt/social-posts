@@ -5189,5 +5189,24 @@
       "primary": "https://x.com/poteto/status/2126754224843473374",
       "author": "@poteto"
     }
+  },
+  {
+    "id": "x261202",
+    "day": 0,
+    "slot": "12:00",
+    "style": "ours",
+    "theme": "light",
+    "pillar": "news",
+    "format": "x-news",
+    "card": {
+      "text": "Claude Code's security scanner now runs as a GitHub Action. It reviews pull requests for vulnerabilities and can block the merge.\n\nThe lesson: AI review is [[one more check in CI]], not the only one. Tests, lint and scanners still run beside it."
+    },
+    "caption": "Claude Code's security scanner can now review your pull requests on GitHub before they merge.\n\nWhat happened: The Claude Code team (@ClaudeDevs) announced yesterday that the Claude Security plugin now runs as a GitHub Action. It reviews each pull request for vulnerabilities, suggests fixes you can commit, and can block the merge. The docs add a warning: use it only in a repo where you trust everyone who can push, because text added to a pull request can steer the scan.\n\nWhy it matters for you: A GitHub Action is a job that runs on every push or pull request. Teams use these checks to stop bad code before it reaches main. An AI reviewer is one more check, not the only one. The docs say it runs alongside static analysis and dependency scanners, not instead of them.\n\nTakeaway: Interviewers often ask what happens between git push and production. Know the answer: tests, lint, security scans, review.\n\nWhat checks run on your project before code merges?\n\nSource: https://x.com/ClaudeDevs/status/2127487260300079139 and https://code.claude.com/docs/en/claude-security",
+    "publishAt": "2026-12-02T12:00:00+05:30",
+    "source": {
+      "tweet": "https://x.com/ClaudeDevs/status/2127487260300079139",
+      "primary": "https://code.claude.com/docs/en/claude-security",
+      "author": "@ClaudeDevs"
+    }
   }
 ]

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "window": {"since_time": 1796063400, "until_time": 1796149800, "istDay": "2026-12-01"},
+  "picked": {
+    "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+    "author": "@ClaudeDevs",
+    "category": "ai",
+    "likes": 7832, "reposts": 729, "replies": 264, "bookmarks": 5843, "views": 700386,
+    "raw": 22032, "R": 1, "S": 1, "score": 22032,
+    "note": "Claude Security plugin for Claude Code runs as a GitHub Action: reviews PRs for vulnerabilities, suggests fixes, can block the merge. Verified on code.claude.com/docs/en/claude-security (also: trust-everyone-who-can-push warning, fork PRs fail by default, complements static analysis). Skipped above it: Antigravity ToS update by @_mohansolo (raw 32,447; same story as the 30 Nov reserve @rodydavis), CellGemma by @sundarpichai (raw 46,742; cell biology, off-topic for audience), Sue_quinha meme (joke).",
+    "postId": "x261202",
+    "publishAt": "2026-12-02T12:00:00+05:30"
+  },
+  "reserve": [
+    {"url": "https://x.com/mattyp/status/2127471211676611049", "author": "@mattyp", "category": "ai", "likes": 5221, "reposts": 395, "replies": 304, "bookmarks": 954, "raw": 9135, "R": 1, "S": 1, "score": 9135, "note": "Cursor renamed to Grok Build. First-party post from the Cursor side; check Cursor's own blog before use."},
+    {"url": "https://x.com/OpenAIDevs/status/2127535412822659537", "author": "@OpenAIDevs", "category": "ai", "likes": 3505, "reposts": 510, "replies": 301, "bookmarks": 1642, "raw": 9013, "R": 1, "S": 1, "score": 9013, "note": "Codex Cloud can use a browser and desktop to build/test features and reproduce bugs. First-party; unverified on docs."},
+    {"url": "https://x.com/JulianGarnier/status/2127813577386156501", "author": "@JulianGarnier", "category": "frontend", "likes": 3016, "reposts": 317, "replies": 105, "bookmarks": 2217, "raw": 8504, "R": 1, "S": 1, "score": 8504, "note": "Anime.js v5: visual animation editor in the browser that saves changes to your code. Top frontend pick; author's own release (animejs.com/editor)."},
+    {"url": "https://x.com/mrousavy/status/2127824197334323252", "author": "@mrousavy", "category": "frontend", "likes": 2350, "reposts": 376, "replies": 183, "bookmarks": 1480, "raw": 6794, "R": 1, "S": 1, "score": 6794, "note": "NitroUI: framework for native mobile apps with React and JavaScript, from Margelo (follow-up to 28 Nov reserve teaser). Author's own announcement; unverified."}
+  ]
+}
