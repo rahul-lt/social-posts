@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "window": {"since_time": 1796149800, "until_time": 1796236200, "istDay": "2026-12-02"},
+  "picked": {
+    "url": "https://x.com/pushmatrix/status/2128134410180448618",
+    "author": "@pushmatrix",
+    "category": "frontend",
+    "likes": 3405, "reposts": 412, "replies": 173, "bookmarks": 2637, "views": 220241,
+    "raw": 10195, "R": 1, "S": 1, "score": 10195,
+    "note": "Shopify's BFCM 2026 skate game: browser, 4K 120fps, under 20MB, three.js + React Three Fiber v10 alpha + WebGPU renderer, Rapier physics, procedural uber shader, KTX2 textures (PNG load blocked render thread). Verified in the author's own thread; game lives on bfcm.shopify.com (Shopify BFCM Live Globe 2026, skate .glb assets). Skipped above it: @benmathew Anthropic/CodePath $85k (raw 37,748; bookmark-bait framing, no primary page found, likely US-only), SubQ Savant by @alex_whedon (raw 23,362 x R 0.6; self-reported 'replace Transformers' claims), @unusual_whales Apple v OpenAI (legal/markets), GPT-6.2 Cyber (R 0.6, 6,704).",
+    "postId": "x261203",
+    "publishAt": "2026-12-03T12:00:00+05:30"
+  },
+  "reserve": [
+    {"url": "https://x.com/lydiahallie/status/2127937350835806672", "author": "@lydiahallie", "category": "ai", "likes": 3179, "reposts": 238, "replies": 354, "bookmarks": 991, "raw": 7053, "R": 1, "S": 1, "score": 7053, "note": "Claude Code: 400k auto-compact now the default for most 1M models; '/autocompact 1m' keeps the full window. First-party; unverified on docs."},
+    {"url": "https://x.com/taylorotwell/status/2128190652580352275", "author": "@taylorotwell", "category": "backend", "likes": 4809, "reposts": 1138, "replies": 391, "bookmarks": 845, "raw": 10339, "R": 0.6, "S": 1, "score": 6203, "note": "Laravel for Go (and Laravel Rust, built in tandem, feature parity). Author's own announcement; cluster with 2127836484661400059, 2128192852501156197."},
+    {"url": "https://x.com/nodejs/status/2128126971620028633", "author": "@nodejs", "category": "backend", "likes": 2400, "reposts": 659, "replies": 43, "bookmarks": 759, "raw": 5408, "R": 1, "S": 1, "score": 5408, "note": "Node.js security release pre-alert: all active lines patched on or after 9 Dec 2026, highest severity HIGH. Good timely post around 9-10 Dec."},
+    {"url": "https://x.com/nextjs/status/2128180315495751734", "author": "@nextjs", "category": "frontend", "likes": 1712, "reposts": 214, "replies": 55, "bookmarks": 403, "raw": 3166, "R": 1, "S": 1, "score": 3166, "note": "Next.js 16.5: 76% faster cold Turbopack compiles, cross-deployment caching, per-link prefetching, experimental Go routes (nextjs.org/blog/next-16-5). Related: @rauchg 2128184275874746566."}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-12-03T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "Shopify built a skate game that runs in a browser tab, and it is a React app.\n\nWhat happened: Daniel Beauchamp (@pushmatrix) shared how Shopify made the game for its 2026 BFCM live globe. It runs at 4K 120fps, works on mobile and is under 20MB. The team built it on three.js with React Three Fiber and the new WebGPU renderer, with Rapier for physics. There are hardly any textures: most surfaces use patterns drawn by a shader. The few textures left use KTX2 compression, because loading a PNG texture blocked the render thread.\n\nWhy it matters for you: Fast pages usually come from sending less, not from smarter code. The same rule holds for a normal website: smaller images, fewer requests, nothing heavy blocking the main thread.\n\nTakeaway: When an interviewer asks how you would speed up a page, start with the Network tab, not the code.\n\nOpen your project's Network tab. What is the biggest file it loads?\n\nSource: https://x.com/pushmatrix/status/2128134410180448618 and https://bfcm.shopify.com/\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "Shopify built a skate game that runs in the browser at 4K 120fps, in under 20MB. It's a React app.\n\nThe lesson: speed came from [[shipping fewer bytes]]. Almost no textures, patterns drawn in code, and compressed ones that don't freeze loading.",
+  "title": "Nugget X261203"
+}
