@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04",
+  "window": {"since_time": 1796236200, "until_time": 1796322600, "istDay": "2026-12-03"},
+  "picked": {
+    "url": "https://x.com/asha_shar/status/2128202307942908195",
+    "author": "@asha_shar",
+    "category": "devs",
+    "likes": 76892, "reposts": 9106, "replies": 2268, "bookmarks": 12596, "views": 5674389,
+    "raw": 129362, "R": 0.6, "S": 1, "score": 77617,
+    "note": "Xbox developer changes: retail consoles as devkits (ID@XBOX), up-front concept approval removed (up to 14 business days), private Playtest up to 10,000 players without certification, XBOX CLI public preview on GitHub ('scriptable, agent-friendly workflows'), PlayFab Foundation Mode for all titles, docs.xbox.com. Verified on Xbox Wire (news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/, read in Chrome; curl blocked by Cloudflare). Cluster: @XBOXGameDev 2128219665067573347, @WinC_Gaming 2128202791755886885, @majornelson 2128516140075016454. Angle: turn manual dashboard work into a CLI.",
+    "postId": "x261204",
+    "publishAt": "2026-12-04T12:00:00+05:30"
+  },
+  "reserve": [
+    {"url": "https://x.com/OpenAI/status/2128275305320399293", "author": "@OpenAI", "category": "ai", "likes": 23593, "reposts": 2714, "replies": 1189, "bookmarks": 2448, "raw": 38673, "R": 0.6, "S": 1, "score": 23204, "note": "OpenAI and SpaceX agreement brings OpenAI models (incl. Astra) back to Build (formerly Cursor). Corporate deal; not fact-checked."},
+    {"url": "https://x.com/reggieonx/status/2128203069414674898", "author": "@reggieonx", "category": "ai", "likes": 8566, "reposts": 1066, "replies": 103, "bookmarks": 13713, "raw": 38536, "R": 1, "S": 0.6, "score": 23122, "note": "Rewrite: 28-min video on prompting by the Claude Code creator. Primary video not located; needs the author's own post."},
+    {"url": "https://x.com/ZabihullahAtal/status/2128454376448544799", "author": "@ZabihullahAtal", "category": "devs", "likes": 4804, "reposts": 611, "replies": 81, "bookmarks": 9557, "raw": 25464, "R": 1, "S": 0.6, "score": 15278, "note": "Rewrite: Anthropic 'Claude Certified Developer' free program. Bookmark bait; verify on anthropic.com before use."},
+    {"url": "https://x.com/MiniMax_AI/status/2128508504067436763", "author": "@MiniMax_AI", "category": "ai", "likes": 9439, "reposts": 1505, "replies": 442, "bookmarks": 1454, "raw": 17125, "R": 0.6, "S": 1, "score": 10275, "note": "MiniMax M4: 2.74T params, 66B active, 1M context. First-party. Also seen: big-tech joint post-quantum crypto statement (@spectatorindex 2128336711302480040, rewrites only, raw 13,387)."}
+  ]
+}

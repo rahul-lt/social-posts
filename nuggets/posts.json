@@ -5227,5 +5227,24 @@
       "primary": "https://bfcm.shopify.com/",
       "author": "@pushmatrix"
     }
+  },
+  {
+    "id": "x261204",
+    "day": 0,
+    "slot": "12:00",
+    "style": "ours",
+    "theme": "light",
+    "pillar": "news",
+    "format": "x-news",
+    "card": {
+      "text": "Xbox now lets developers use a normal retail console as a devkit, and dropped an approval step that took up to 14 business days.\n\nThe idea to learn: it also shipped a CLI so [[scripts and AI agents can do the clicking]]. If you do a task by hand every week, make it a command."
+    },
+    "caption": "Xbox made it easier for any developer to build and ship a game on its consoles.\n\nWhat happened: On 2 Dec Asha (@asha_shar) posted the list of changes, and Xbox Wire published the details. A retail Xbox console can now be activated as a devkit. The up-front concept approval step, which added up to 14 business days, is gone. Private playtests can reach up to 10,000 players without certification. A new XBOX CLI, in public preview on GitHub, turns manual Partner Center tasks like game setup and test accounts into \"scriptable, agent-friendly workflows\". The post got 76,000+ likes.\n\nWhy it matters for you: When a task means clicking through forms, platforms now turn it into a command that a script or an AI agent can run.\n\nTakeaway: Learn one CLI well (git, gh, or your cloud's) and automate one task you repeat every week.\n\nWhat is one task you still do by hand that a script could do?\n\nSource: https://x.com/asha_shar/status/2128202307942908195 and https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+    "publishAt": "2026-12-04T12:00:00+05:30",
+    "source": {
+      "tweet": "https://x.com/asha_shar/status/2128202307942908195",
+      "primary": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+      "author": "@asha_shar"
+    }
   }
 ]
