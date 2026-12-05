@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-12-05T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "Vercel's Guillermo Rauch published a guide on what the post-quantum news means for websites.\n\nWhat happened: In his article on 4 Dec, Guillermo Rauch (@rauchg) wrote that US agencies (ONCD, NSA, CISA) say recent AI findings affect some cryptography but \"do not present an immediate and widespread threat\". His breakdown: modern browsers and CDNs already use post-quantum key exchange for traffic, data encrypted with AES-256 is largely unaffected, and auth (certificates, SSH keys, signing keys) is where teams should act now. He also open sourced a tool that checks any website.\n\nWhy it matters for you: Symmetric encryption uses one shared secret key. Public-key crypto (RSA, elliptic curves) uses a key pair, and that is the part under pressure.\n\nTakeaway: \"Walk me through a TLS handshake\" is a common interview question. Know which step uses the key pair and which uses the shared key.\n\nHave you checked your own site yet?\n\nSource: https://x.com/rauchg/status/2128588951602811012 and https://ismywebsitepostquantum.vercel.app\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "Vercel's Guillermo Rauch wrote a calm guide to this week's post-quantum scare. Most encryption is fine.\n\nThe idea to learn: [[symmetric vs public-key crypto]]. AES-256 on your data is still strong. RSA and elliptic curves in certificates, SSH keys and logins come first.",
+  "title": "Nugget X261205"
+}

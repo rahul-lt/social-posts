@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "window": {"since_time": 1796322600, "until_time": 1796409000, "istDay": "2026-12-04"},
+  "picked": {
+    "url": "https://x.com/rauchg/status/2128588951602811012",
+    "author": "@rauchg",
+    "category": "news",
+    "likes": 1973, "reposts": 344, "replies": 128, "bookmarks": 1599, "views": 404678,
+    "raw": 6371, "R": 1, "S": 1, "score": 6371,
+    "note": "Post-quantum field guide (X article 'The eye of a cryptographic storm'): agencies say AI findings 'do not present an immediate and widespread threat'; browsers/CDNs already use hybrid PQ key exchange (Vercel X25519MLKEM768); AES-256 data at rest largely unaffected; auth (certs, SSH, signing keys) is where to act, move to ML-DSA. Open-sourced ismywebsitepostquantum.vercel.app (verified: TLS 1.3 handshake probe + X.509 inspector, repo github.com/rauchg/ismywebsitepostquantum). Cluster: @factory migrate-post-quantum skill 2128618549803638971, FT report via @spectatorindex 2128587159196299420. Skipped above it: @almonk how-I-made-a-video thread (raw 15,130, R 0.6, not news), @Sam_McCandlish 1e26 FLOPs compute claim (raw 11,647, R 0.6, AI regulation/policy), @ericzakariasson Grok for Builders (raw 10,633, R 0.6, token giveaway promo). Angle: symmetric vs public-key crypto, TLS handshake.",
+    "postId": "x261205",
+    "publishAt": "2026-12-05T12:00:00+05:30"
+  },
+  "reserve": [
+    {"url": "https://x.com/tan_stack/status/2128576101886918883", "author": "@tan_stack", "category": "frontend", "likes": 1547, "reposts": 174, "replies": 38, "bookmarks": 1984, "raw": 6015, "R": 1, "S": 1, "score": 6015, "note": "TanStack Oracles early preview: define how software should behave, test real implementations against it; helps coding agents find bugs. First-party; check tanstack.com before use."},
+    {"url": "https://x.com/xikhar/status/2128659387103445054", "author": "@xikhar", "category": "frontend", "likes": 1554, "reposts": 125, "replies": 83, "bookmarks": 1749, "raw": 5634, "R": 0.6, "S": 1, "score": 3380, "note": "pixelcore agent skill: pixel animations/games in the browser with plain WebGL2 shaders, zero deps (npx skills add xikhar/pixelcore). Author's own."},
+    {"url": "https://x.com/CloudflareDev/status/2128601536767152188", "author": "@CloudflareDev", "category": "backend", "likes": 1143, "reposts": 163, "replies": 28, "bookmarks": 729, "raw": 3039, "R": 1, "S": 1, "score": 3039, "note": "workerd gains celld: self-host a cluster of Durable Objects on your own machines (Deno team joined Cloudflare in Oct). First-party; verify on Cloudflare blog."},
+    {"url": "https://x.com/satyanadella/status/2128913324612219128", "author": "@satyanadella", "category": "ai", "likes": 1391, "reposts": 167, "replies": 170, "bookmarks": 203, "raw": 2811, "R": 0.6, "S": 1, "score": 1687, "note": "Copilot Fusion #1 on Artificial Analysis Agent Index, up to 67% lower cost per task. Vendor benchmark claim; check the index page."}
+  ]
+}
