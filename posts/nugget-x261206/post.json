@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-12-06T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "Vercel Labs released tui, a TypeScript library for building terminal apps.\n\nWhat happened: Chris Tate (@ctatedev) announced tui on 5 Dec. You write a view function that draws the whole screen from your state, and tui handles keys, the mouse and screen diffing. The same file runs on Node.js 24 or compiles to one native executable with scriptc. The README says that native build starts in about 2 ms and uses about 4 MB of memory. It also ships an MCP server, so an AI agent can read and use a running app. It is marked experimental, and the API will change before 1.0.\n\nWhy it matters for you: This is the model React uses. Your UI is a function of state, and the library works out what changed on screen.\n\nTakeaway: If an interviewer asks why React re-renders, explain UI = f(state) and diffing. The same idea carries over to tui, React Native and most new UI libraries.\n\nWhich terminal tool would you build first?\n\nSource: https://x.com/ctatedev/status/2129033440440017207 and https://github.com/vercel-labs/tui\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "Vercel Labs released tui: write terminal apps in TypeScript, then compile them to one native file that starts in about 2 ms.\n\nThe idea to learn: [[UI is a function of state]]. You write a view from your state, and tui diffs the screen. Same idea as React, now in the terminal.",
+  "title": "Nugget X261206"
+}

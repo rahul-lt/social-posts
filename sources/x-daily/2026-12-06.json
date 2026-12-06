@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-06",
+  "window": {"since_time": 1796409000, "until_time": 1796495400, "istDay": "2026-12-05"},
+  "note": "7 of 8 queries collected (292 tweets). The 'news' query hit an X access check (x.com/account/access) and was not retried past it.",
+  "picked": {
+    "url": "https://x.com/ctatedev/status/2129033440440017207",
+    "author": "@ctatedev",
+    "category": "ai",
+    "likes": 2021, "reposts": 207, "replies": 116, "bookmarks": 1446, "views": 151622,
+    "raw": 5791, "R": 1, "S": 1, "score": 5791,
+    "note": "tui: Vercel Labs experiment, TypeScript terminal apps; view function draws screen from state, tui diffs; runs on Node 24 or compiles to native via scriptc; README: ~2 ms start, ~4 MB memory, tui/agent MCP server; experimental, API changes before 1.0. Verified on github.com/vercel-labs/tui README + npm tui (0.1.0 published 2026-12-04T23:31Z). Skipped above it: @ClaudeDevs desktop app update (raw 13,577) because Claude Code already ran 11-23 and 12-02; @weishu1024 iOS apps on Android (6,229 x R 0.6, browser/emulation topic ran 11-29). Angle: UI = f(state), diffing.",
+    "postId": "x261206",
+    "publishAt": "2026-12-06T12:00:00+05:30"
+  },
+  "reserve": [
+    {"url": "https://x.com/ClaudeDevs/status/2128934718662172914", "author": "@ClaudeDevs", "category": "ai", "likes": 6627, "reposts": 479, "replies": 248, "bookmarks": 2500, "score": 13577, "note": "Claude Code desktop app: drafts CLAUDE.md, edit memory/settings in app. Skipped: Claude Code topic in last 14 days."},
+    {"url": "https://x.com/ericc_ch/status/2128929343074443642", "author": "@ericc_ch", "category": "frontend-wide", "likes": 1432, "reposts": 106, "replies": 39, "bookmarks": 1282, "score": 4364, "note": "tinybrowser: ~20MB browser for playwright/cdp/webdriver, compiles to wasm. Unverified."},
+    {"url": "https://x.com/pankajkumar68/status/2129063336952426555", "author": "@pankajkumar68", "category": "india", "likes": 2689, "reposts": 159, "replies": 93, "bookmarks": 391, "score": 2497, "note": "IIT Kharagpur student's 9 crore offer from US trading firm (raw 4,161 x S 0.6, rewrite; find IIT KGP source). Cluster: @chiru_chintha 2129137125962772655 (HRT, Codeforces)."},
+    {"url": "https://x.com/typescript/status/2128929835808661922", "author": "@typescript", "category": "frontend", "likes": 1469, "reposts": 169, "replies": 22, "bookmarks": 126, "score": 2147, "note": "TypeScript 7.1 RC: new API, content mappers, 25% faster builds, 25% less memory. First-party; devblogs.microsoft.com/typescript."}
+  ]
+}
