@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-07",
+  "picked": {"url": "https://x.com/AnkaHeChen/status/2129458926328639587", "author": "@AnkaHeChen", "category": "devs", "likes": 10894, "reposts": 1269, "replies": 310, "bookmarks": 10363, "raw": 35398, "R": 0.6, "S": 1, "score": 21239, "primary": "https://zhoujingyu.com/nedo/", "note": "NeDO neural cloth solver (NVIDIA + Dalian UT), 110K params, live WebGPU demo in browser"},
+  "reserve": [
+    {"url": "https://x.com/DogukanUrker/status/2129542368403845427", "author": "@DogukanUrker", "category": "devs", "likes": 2823, "reposts": 166, "replies": 107, "bookmarks": 3721, "raw": 11025, "R": 1, "S": 0.6, "score": 6615, "note": "Qwen4-35B-A3B locally on RTX 3060 at 1M context; cluster with @tomgreenwald (GTX 1650, own work, 5844). Find primary source."},
+    {"url": "https://x.com/cabbitar/status/2129298414517023175", "author": "@cabbitar", "category": "ai", "likes": 4762, "reposts": 685, "replies": 86, "bookmarks": 5008, "raw": 16492, "R": 0.6, "S": 0.6, "score": 5937, "note": "$15 USB-C LiDAR on Android, built with Claude; rewrite account, needs original author"},
+    {"url": "https://x.com/benjitaylor/status/2129305096093876272", "author": "@benjitaylor", "category": "frontend-wide", "likes": 3329, "reposts": 74, "replies": 137, "bookmarks": 1459, "raw": 6943, "R": 0.6, "S": 1, "score": 4166, "note": "animated mini-me on personal site benji.org"},
+    {"url": "https://x.com/KalshiAI/status/2129602015533597027", "author": "@KalshiAI", "category": "news", "likes": 2107, "reposts": 111, "replies": 51, "bookmarks": 1501, "raw": 5535, "R": 1, "S": 0.6, "score": 3321, "note": "Microsoft Research Freehand: single-bash-tool coding harness beats Codex/Claude Code/Gemini CLI, 49% cheaper; also @rohanpaul_ai (4444). Find MSR paper/repo."}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-12-07T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "Researchers from NVIDIA and Dalian University of Technology released NeDO, a small neural network that simulates cloth, with a demo that runs in your browser.\n\nWhat happened: Anka He Chen (@AnkaHeChen) of NVIDIA announced NeDO (Neural Deformable Optimizer) on 6 Dec. The project page says it has about 110K parameters, trained in 98 minutes on one RTX 4090 using only single-layer garments, and still handles multi-layer outfits and squishy volumetric bodies with zero intersections. The interactive demo \"runs directly on your GPU via WebGPU\".\n\nWhy it matters for you: WebGPU is the browser API that lets JavaScript use the GPU for general computation, not only graphics. Work that once needed a native app or a server can run on the visitor's own device.\n\nTakeaway: A GPU is fast here because it runs the same small math on thousands of points at once. That is the answer to the classic \"CPU vs GPU\" interview question.\n\nHave you tried WebGPU yet?\n\nSource: https://x.com/AnkaHeChen/status/2129458926328639587 and https://zhoujingyu.com/nedo/\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "NVIDIA and Dalian University researchers released NeDO, a 110K-parameter network that simulates cloth. Its demo runs live in a browser tab.\n\nThe idea to learn: [[WebGPU lets a web page use your GPU for compute]], not only for drawing pixels.",
+  "title": "Nugget X261207"
+}
