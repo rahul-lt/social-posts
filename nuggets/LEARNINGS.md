@@ -58,6 +58,17 @@ The `tech-nugget` skill reads this file before writing anything. Update it after
 
 Updated by the skill after each review round. Newest first.
 
+- 2026-12-07, weekly analytics review (`plans/reviews/2026-12-07.md`, 28d top 50, floor 400).
+  - Career "pick one" questions 0 of 6 since Nov 13 (n195 <400 the latest). → Rule: slot retired; n246, n253,
+    n262 rewritten as code-review cards. Don't write new ones in refills.
+  - Login/signup/OTP screens are the top seam: n188 166k, n198 94k, n190 45k, n193 13k. → Rule: refills lead with
+    auth/checkout form bugs and network-failure bugs (n214 27k, n208 17k, n206 27k).
+  - Thu-Sun 7 of 12 nugget posts cleared 8k; Mon-Wed 1 of 9 cleared 3k. → Rule: strongest cards Thu 23:30 to
+    Sun 07:00 (was Fri 23:30).
+  - A11y-only bugs 4 of 6 under 1k (n179, n197, n200, n205). → Use a11y only with a symptom every user sees.
+  - x-news dev-tool/model launches 8 of 8 under 1.2k; winners were platform/policy changes (Play trader 95k) or
+    "try it in a browser" (Linux in a tab 33k). → Recommend changing x-daily-news.md §3 scoring (not done here).
+
 - 2026-11-30, weekly analytics review (`plans/reviews/2026-11-30.md`, 28d top 50, floor 215).
   - Career "pick one" questions flopped: n159 411, n171 <215, n178 1,317, n184 <215 (n147 the only winner).
     → Rule: no new career questions until one clears 5k again; n201/n207/n219/n225/n234/n237 rewritten as

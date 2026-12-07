@@ -3,7 +3,7 @@
   "platforms": [
     "linkedin"
   ],
-  "caption": "Both paths get people to senior roles. They teach different things.\n\nA product company makes you live with your own code. You see what breaks at scale, what users actually do, and why that shortcut from last year hurts now. The pay gap is real, and it compounds into your next hike.\n\nA consultancy puts you in many codebases and stacks fast, and you learn to talk to clients. But you often leave a project before the consequences of your decisions show up.\n\nWhat would you pick, and would your answer change if the gap were ₹2 LPA instead of ₹4?\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
-  "altText": "Your first switch. Pick one:\n\nA) ₹8 LPA at a product company: one codebase, you own features for years\nB) ₹12 LPA at a consultancy: a new client project every few months\n\n[[Which one, and why?]]",
+  "caption": "The AI built the OTP screen as six separate boxes. Users copy the code from the SMS, paste it, and only the first digit lands.\n\nLook at the card. Each box has maxLength={1}. Paste 482913 into the first box and the browser only lets one character in. The 4 stays, the other five digits are thrown away, and the user types them by hand.\n\nFix: handle paste yourself. Read the clipboard text, keep only the digits, and save all six at once. Here every box reads from one otp string, so one setOtp fills them all.\n\nSimpler still: one input with autocomplete=\"one-time-code\", styled to look like boxes. Phones can then offer the code from the SMS directly.\n\nSource: MDN, maxlength attribute; MDN, ClipboardEvent.clipboardData.\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "",
   "title": "Nugget N246"
 }

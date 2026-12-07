@@ -4516,17 +4516,39 @@
     "id": "n246",
     "day": 24,
     "slot": "19:30",
-    "style": "ours",
-    "theme": "light",
-    "pillar": "career",
-    "format": "question",
+    "style": "piyush",
+    "theme": "navy",
+    "pillar": "frontend",
+    "format": "code-review",
     "card": {
-      "text": "Your first switch. Pick one:\n\nA) ₹8 LPA at a product company: one codebase, you own features for years\nB) ₹12 LPA at a consultancy: a new client project every few months\n\n[[Which one, and why?]]"
+      "title": "The OTP is copied.\nWhy does paste fill only one box?",
+      "panels": [
+        {
+          "tone": "bad",
+          "label": "AI-generated",
+          "file": "Otp.jsx",
+          "hl": [
+            3
+          ],
+          "code": "<input key={i}\n  value={otp[i] ?? ''}\n  maxLength={1}\n  onChange={(e) => type(i, e)} />"
+        },
+        {
+          "tone": "good",
+          "label": "What I'd merge",
+          "file": "Otp.jsx",
+          "hl": [
+            1,
+            3
+          ],
+          "code": "onPaste={(e) => {\n  e.preventDefault();\n  setOtp(e.clipboardData\n    .getData('text')\n    .replace(/\\D/g, '')\n    .slice(0, 6));\n}}"
+        }
+      ],
+      "note": "[[maxLength={1}]] keeps the first pasted digit and drops the rest."
     },
-    "caption": "Both paths get people to senior roles. They teach different things.\n\nA product company makes you live with your own code. You see what breaks at scale, what users actually do, and why that shortcut from last year hurts now. The pay gap is real, and it compounds into your next hike.\n\nA consultancy puts you in many codebases and stacks fast, and you learn to talk to clients. But you often leave a project before the consequences of your decisions show up.\n\nWhat would you pick, and would your answer change if the gap were ₹2 LPA instead of ₹4?",
+    "caption": "The AI built the OTP screen as six separate boxes. Users copy the code from the SMS, paste it, and only the first digit lands.\n\nLook at the card. Each box has maxLength={1}. Paste 482913 into the first box and the browser only lets one character in. The 4 stays, the other five digits are thrown away, and the user types them by hand.\n\nFix: handle paste yourself. Read the clipboard text, keep only the digits, and save all six at once. Here every box reads from one otp string, so one setOtp fills them all.\n\nSimpler still: one input with autocomplete=\"one-time-code\", styled to look like boxes. Phones can then offer the code from the SMS directly.\n\nSource: MDN, maxlength attribute; MDN, ClipboardEvent.clipboardData.",
     "publishAt": "2026-12-17T19:30:00+05:30",
-    "hookFamily": "career-dilemma",
-    "why": "Rule 13: salary-number dilemma like n64 (₹6 vs ₹9 LPA, 3.5k); theme assigned to this lane, not run before.",
+    "hookFamily": "ai-built",
+    "why": "Review 2026-12-07: career questions 0 of 6 since Nov 13 -> code-review. Sibling of the two biggest posts (n188 OTP 166k, n198 paste 94k).",
     "planId": "p071"
   },
   {
@@ -4744,17 +4766,39 @@
     "id": "n253",
     "day": 27,
     "slot": "19:30",
-    "style": "ours",
-    "theme": "light",
-    "pillar": "career",
-    "format": "question",
+    "style": "piyush",
+    "theme": "navy",
+    "pillar": "frontend",
+    "format": "code-review",
     "card": {
-      "text": "6 months before your first job. Pick one:\n\nA) Build with AI coding tools: 5 projects, AI writes most of the code\nB) Write it yourself: 2 projects, AI only to explain and review\n\n[[Which one, and why?]]"
+      "title": "Tap Resend twice.\nWhy is the 30s timer over in 15?",
+      "panels": [
+        {
+          "tone": "bad",
+          "label": "Common answer",
+          "file": "Resend.jsx",
+          "hl": [
+            3
+          ],
+          "code": "function onResend() {\n  sendOtp(); setLeft(30);\n  setInterval(() =>\n    setLeft((s) => s - 1), 1000);\n}"
+        },
+        {
+          "tone": "good",
+          "label": "What I'd merge",
+          "file": "Resend.jsx",
+          "hl": [
+            3,
+            5
+          ],
+          "code": "useEffect(() => {\n  if (left <= 0) return;\n  const t = setTimeout(() =>\n    setLeft(left - 1), 1000);\n  return () => clearTimeout(t);\n}, [left]);"
+        }
+      ],
+      "note": "Every tap starts [[another interval]]. Resend should only set 30."
     },
-    "caption": "Both paths get people hired. They prepare you for different first months.\n\nBuilding with AI tools gets you more shipped work, and most teams now expect you to use Copilot, Cursor or Claude Code well. But in the interview you have to explain code you didn't write, and when the AI is wrong you need to know why.\n\nWriting it yourself is slower and you'll ship less. But you can defend every line, and debugging without a prompt box becomes normal.\n\nWhat would you pick, and how do you check you actually understand what the AI wrote?",
+    "caption": "Add a Resend OTP timer in your machine coding round, tap Resend twice, and the 30-second countdown is over in 15 seconds. Then it shows -1, -2, -3.\n\nLook at the card. Every tap starts a new setInterval, and nothing clears the old one. Two taps, two intervals, each taking a second off. Nothing stops them at 0 either.\n\nFix: let the countdown value own the timer. The effect schedules one setTimeout for the next second, and its cleanup cancels it when left changes or the component unmounts. Resend only sets left back to 30, so there is never more than one timer.\n\nAlso disable Resend until the timer reaches 0. The interviewer will ask.\n\nSource: react.dev, useEffect (cleanup function); MDN, setInterval().",
     "publishAt": "2026-12-20T19:30:00+05:30",
-    "hookFamily": "career-dilemma",
-    "why": "Rules 13+16: dilemma names real tools; AI-and-learning question shape (n72) as a two-path pick, assigned theme.",
+    "hookFamily": "machine-coding-round",
+    "why": "Review 2026-12-07: career questions 0 of 6 since Nov 13 -> code-review. OTP-flow sibling (n188), weekend slot, visible symptom.",
     "planId": "p080"
   },
   {
@@ -5025,17 +5069,40 @@
     "id": "n262",
     "day": 30,
     "slot": "19:30",
-    "style": "ours",
-    "theme": "light",
-    "pillar": "career",
-    "format": "question",
+    "style": "piyush",
+    "theme": "navy",
+    "pillar": "frontend",
+    "format": "code-review",
     "card": {
-      "text": "Year 2 as a frontend developer. Pick one:\n\nA) Stay frontend and become the team's go-to for React and performance\nB) Move to a backend or AI team and start near the bottom again\n\n[[Which one, and why?]]"
+      "title": "Signed up on a laptop.\nWhy can't the phone log in?",
+      "panels": [
+        {
+          "tone": "bad",
+          "label": "AI-generated",
+          "file": "Login.jsx",
+          "hl": [
+            1,
+            3
+          ],
+          "code": "<input type=\"text\" name=\"email\" />\n\nawait login(email, password);"
+        },
+        {
+          "tone": "good",
+          "label": "What I'd merge",
+          "file": "Login.jsx",
+          "hl": [
+            1,
+            5
+          ],
+          "code": "<input type=\"email\" name=\"email\"\n  autoComplete=\"username\" />\n\nawait login(\n  email.trim().toLowerCase(),\n  password);"
+        }
+      ],
+      "note": "The phone typed [[Priya@gmail.com]]. The server stored priya@gmail.com."
     },
-    "caption": "Both paths get people promoted. The cost is paid at different times.\n\nStaying frontend compounds. Two more years of depth makes you the person people pull into the hardest UI problems, and that's hard to replace.\n\nSwitching costs you some speed and standing for a few months. But year 2 is the cheapest it will ever be: your salary and title haven't locked you in yet, and you bring a frontend view backend and AI teams often lack.\n\nThere's a middle road too: frontend for AI features, like streaming chat UIs.\n\nWhat would you pick, and what would make you switch?",
+    "caption": "The AI built the login form with a plain text field for email. Users sign up on a laptop, log in on a phone, and get \"No account found\".\n\nLook at the card. On a plain text field, many phone keyboards capitalize the first letter, so priya@gmail.com arrives as Priya@gmail.com. Some also add a space after a suggested word. The server compares the strings exactly, so it's a different account.\n\nFix: use type=\"email\". Phones stop capitalizing and show the @ key, and autocomplete=\"username\" lets password managers fill the saved address. Trim and lowercase the email before you send it, and normalize it the same way on the server at signup and login. The server is the one comparing.\n\nSource: MDN, autocapitalize attribute; MDN, input type=\"email\".",
     "publishAt": "2026-12-23T19:30:00+05:30",
-    "hookFamily": "career-dilemma",
-    "why": "Rule 13: two named paths a year-2 dev faces now; assigned theme, distinct from n147 (deep vs full-stack).",
+    "hookFamily": "ai-built",
+    "why": "Review 2026-12-07: career questions 0 of 6 since Nov 13 -> code-review. Auth-form sibling of n190/n198 (45k/94k).",
     "planId": "p089"
   },
   {
@@ -5283,6 +5350,25 @@
       "tweet": "https://x.com/ctatedev/status/2129033440440017207",
       "primary": "https://github.com/vercel-labs/tui",
       "author": "@ctatedev"
+    }
+  },
+  {
+    "id": "x261207",
+    "day": 0,
+    "slot": "12:00",
+    "style": "ours",
+    "theme": "light",
+    "pillar": "news",
+    "format": "x-news",
+    "card": {
+      "text": "NVIDIA and Dalian University researchers released NeDO, a 110K-parameter network that simulates cloth. Its demo runs live in a browser tab.\n\nThe idea to learn: [[WebGPU lets a web page use your GPU for compute]], not only for drawing pixels."
+    },
+    "caption": "Researchers from NVIDIA and Dalian University of Technology released NeDO, a small neural network that simulates cloth, with a demo that runs in your browser.\n\nWhat happened: Anka He Chen (@AnkaHeChen) of NVIDIA announced NeDO (Neural Deformable Optimizer) on 6 Dec. The project page says it has about 110K parameters, trained in 98 minutes on one RTX 4090 using only single-layer garments, and still handles multi-layer outfits and squishy volumetric bodies with zero intersections. The interactive demo \"runs directly on your GPU via WebGPU\".\n\nWhy it matters for you: WebGPU is the browser API that lets JavaScript use the GPU for general computation, not only graphics. Work that once needed a native app or a server can run on the visitor's own device.\n\nTakeaway: A GPU is fast here because it runs the same small math on thousands of points at once. That is the answer to the classic \"CPU vs GPU\" interview question.\n\nHave you tried WebGPU yet?\n\nSource: https://x.com/AnkaHeChen/status/2129458926328639587 and https://zhoujingyu.com/nedo/",
+    "publishAt": "2026-12-07T12:00:00+05:30",
+    "source": {
+      "tweet": "https://x.com/AnkaHeChen/status/2129458926328639587",
+      "primary": "https://zhoujingyu.com/nedo/",
+      "author": "@AnkaHeChen"
     }
   }
 ]
