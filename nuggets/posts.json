@@ -5370,5 +5370,24 @@
       "primary": "https://zhoujingyu.com/nedo/",
       "author": "@AnkaHeChen"
     }
+  },
+  {
+    "id": "x261209",
+    "day": 0,
+    "slot": "12:00",
+    "style": "ours",
+    "theme": "light",
+    "pillar": "news",
+    "format": "x-news",
+    "card": {
+      "text": "Lauren Tan's list for making AI coding agents reliable was saved 23,000+ times yesterday. Almost none of it is prompting.\n\nThe idea to learn: [[move rules out of prompts and into checks]]: types, lint rules, tests, CI."
+    },
+    "caption": "A post asking developers to stop saying \"software factory\" was saved 23,000+ times on X yesterday.\n\nWhat happened: Lauren Tan (@poteto) shared a long list of techniques from a talk at AI Engineer called All Code Is Slop (Except Mine). The list starts with codebase shape (types, clear module boundaries, deleting dead code so agents can't copy the wrong pattern), then static analysis, testing, formal methods, runtime checks, and CI with fast test loops. Rules, skills and prompts come last, \"only for things no tool above can decide\".\n\nWhy it matters for you: An agent copies whatever patterns your repo already has. A type error or a failing lint rule stops it every time. A line in a prompt only asks.\n\nTakeaway: Most of this list is plain software engineering. Learn TypeScript types, one linter and integration tests now, and you are useful with or without agents.\n\nWhich item on that list does your project already have?\n\nSource: https://x.com/poteto/status/2130046873268334977\nhttps://www.youtube.com/watch?v=O_zcc6Xl12g",
+    "publishAt": "2026-12-09T12:00:00+05:30",
+    "source": {
+      "tweet": "https://x.com/poteto/status/2130046873268334977",
+      "primary": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+      "author": "@poteto"
+    }
   }
 ]

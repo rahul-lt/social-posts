@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-09",
+  "picked": {"url": "https://x.com/poteto/status/2130046873268334977", "author": "@poteto", "category": "devs", "likes": 13648, "reposts": 1394, "replies": 447, "bookmarks": 23900, "raw": 66024, "R": 1, "S": 1, "score": 66024, "primary": "https://www.youtube.com/watch?v=O_zcc6Xl12g", "note": "Lauren Tan: drop 'software factory', 7-layer list of deterministic techniques for agents (types, lint, tests, formal methods, runtime, CI) from AIE talk 'All Code Is Slop (Except Mine)'. Cluster: @GergelyOrosz 2130344990576697653 (4828), @Layton_Gott, @musashi_dev, @0xRajat lint rules."},
+  "reserve": [
+    {"url": "https://x.com/shengkunye/status/2130008191815864408", "author": "@shengkunye", "category": "backend", "likes": 16464, "reposts": 1842, "replies": 1059, "bookmarks": 34509, "raw": 93402, "R": 0.6, "S": 1, "score": 56041, "primary": "https://github.com/monid-ai/monid", "note": "Free Social API (Monid): free agent access to Reddit/TikTok/YouTube. Product launch with promo rewrites (@AnatoliKopadze); scraping ToS questions, weak lesson."},
+    {"url": "https://x.com/OpenAIDevs/status/2130036423755780118", "author": "@OpenAIDevs", "category": "devs", "likes": 6177, "reposts": 775, "replies": 326, "bookmarks": 3201, "raw": 15433, "R": 1, "S": 1, "score": 15433, "note": "Codex Capture plugin: records app in action and makes video walkthroughs for PRs. First-party."},
+    {"url": "https://x.com/genevieve__h/status/2130348417347948565", "author": "@genevieve__h", "category": "backend", "likes": 3844, "reposts": 265, "replies": 91, "bookmarks": 3651, "raw": 12040, "R": 0.6, "S": 1, "score": 7224, "note": "Nano Banana 3 transparency + nano-banana-parallax skill for scroll-effect websites."},
+    {"url": "https://x.com/joyofcodedev/status/2130238585974718904", "author": "@joyofcodedev", "category": "frontend-wide", "likes": 3552, "reposts": 385, "replies": 17, "bookmarks": 1589, "raw": 7568, "R": 1, "S": 0.6, "score": 4541, "note": "materia-ui: FF7-style React UI library; find the author's repo."}
+  ]
+}
