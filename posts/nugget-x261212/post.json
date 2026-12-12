@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-12-12T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "Uber says its employees have built more than 30,000 internal apps with AI agents.\n\nWhat happened: Jason Varbedian, a senior staff engineer at Uber, described the platform, called Vibe, on the Uber Engineering blog (@UberEng). An employee describes an app and pastes in screenshots, and an agent plans, builds, tests and deploys it. Most builders work outside engineering. Before publishing, the agent pushes the new version to a staging slot and runs end-to-end tests in a headless browser, clicking buttons and reporting problems. Any bad version can be rolled back.\n\nWhy it matters for you: The agent writes the code in minutes. What makes it safe to ship is ordinary engineering: a staging copy, automated browser tests and a way to undo.\n\nTakeaway: Learn one end-to-end testing tool, like Playwright, and write a test that clicks through your own project. \"How do you test before you deploy?\" is a common interview question.\n\nHave you ever tested a project on a staging copy before it went live?\n\nSource: https://x.com/UberEng/status/2131092922678608292\nhttps://www.uber.com/us/en/blog/ai-vibe-coding/\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "Uber employees have built 30,000+ internal apps with AI agents. Most of the builders are not engineers.\n\nThe idea to learn: before an app goes live, the agent [[tests it in a headless browser on staging]].",
+  "title": "Nugget X261212"
+}
