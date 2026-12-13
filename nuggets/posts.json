@@ -5408,5 +5408,24 @@
       "primary": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
       "author": "@UberEng"
     }
+  },
+  {
+    "id": "x261213",
+    "day": 0,
+    "slot": "12:00",
+    "style": "ours",
+    "theme": "light",
+    "pillar": "news",
+    "format": "x-news",
+    "card": {
+      "text": "OpenAI's new GPT-6.3 Astra is better at learning from how a team already built and tested similar features.\n\nThe idea to learn: before writing a new feature, [[find a similar one in the codebase and follow its pattern]]."
+    },
+    "caption": "OpenAI released GPT-6.3 Astra, its new main model, and it is already in GitHub Copilot.\n\nWhat happened: OpenAI's launch post says Astra is better at learning from how a team has built and tested similar features, and at following the project's conventions. ChatGPT Plus, Pro and Business users get 3x the usage they had on GPT-6.2 Astra. GitHub made it generally available in Copilot on 12 Dec. Sam Altman (@sama) wrote about the launch, and 23,000+ people liked his post.\n\nWhy it matters for you: The model writes better code when your repo already shows it the way. The same is true for you in your first job. A new joiner who copies the pattern of an existing feature gets fewer review comments than one who invents a new style.\n\nTakeaway: Before you write a feature, open a similar one in the codebase and match its folders, naming and tests.\n\nDo you read existing code first, or start writing straight away?\n\nSource: https://x.com/sama/status/2131471538729955377\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+    "publishAt": "2026-12-13T12:00:00+05:30",
+    "source": {
+      "tweet": "https://x.com/sama/status/2131471538729955377",
+      "primary": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "author": "@sama"
+    }
   }
 ]
