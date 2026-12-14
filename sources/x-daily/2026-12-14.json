@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-14",
+  "picked": {"url": "https://x.com/GergelyOrosz/status/2132020016723697894", "author": "@GergelyOrosz", "credited": "@swyx", "category": "career", "likes": 1352, "reposts": 141, "replies": 51, "bookmarks": 1830, "raw": 5498, "R": 1, "S": 1, "score": 5498, "primary": "https://learninpublic.org", "note": "swyx's The Coding Career Handbook now free (was paid per tweet). Verified on learninpublic.org: complete open-source edition, PDF/EPUB/audio, no account; Learn in Public chapter: 'share what you learn, as you learn it', job hunters 'start from zero every time'."},
+  "reserve": [
+    {"url": "https://x.com/deanwperkins/status/2132139758147244366", "author": "@deanwperkins", "category": "ai", "likes": 680, "reposts": 55, "replies": 19, "bookmarks": 1681, "raw": 4228, "R": 1, "S": 0.6, "score": 2537, "note": "Anthropic blog guide on building long-running agents (claude.com/blog). Rewrite account; credit the blog post."},
+    {"url": "https://x.com/Saboo_Shubham_/status/2131838899165212864", "author": "@Saboo_Shubham_", "category": "frontend-wide", "likes": 1812, "reposts": 68, "replies": 132, "bookmarks": 348, "raw": 3172, "R": 0.6, "S": 1, "score": 1903, "note": "Google weekly ship list: Nano Banana 3 layers, multiplayer Gemini Agent, Gemini Transcribe/Live 1."},
+    {"url": "https://x.com/thdxr/status/2132150812306759818", "author": "@thdxr", "category": "devs", "likes": 1722, "reposts": 30, "replies": 121, "bookmarks": 57, "raw": 2380, "R": 0.6, "S": 1, "score": 1428, "note": "dax on reaction to their new programming language; find the language announcement first."},
+    {"url": "https://x.com/hqmank/status/2132049588609524118", "author": "@hqmank", "category": "ai", "likes": 473, "reposts": 44, "replies": 40, "bookmarks": 260, "raw": 1241, "R": 1, "S": 1, "score": 1241, "note": "Antigravity rewrites the whole task log every second when background output changes; SSD wear (after Codex). Needs issue/changelog check."}
+  ]
+}
