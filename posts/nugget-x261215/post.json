@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-12-15T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "Thariq, who used to work on Claude Code at Anthropic, shared how he builds big projects with AI agents, and 22,000+ people saved it yesterday.\n\nWhat happened: Thariq (@trq212) posted his process. Write a detailed spec and ask the model to interview you. Make interactive HTML mockups of the core flows and iterate until they feel right. Then give the agent that context, break the work down and build it piece by piece. If the build drifts too far from the plan, throw it out and start again with what you learned. One-shotting from a spec, or worse a prompt, is \"still bad, and I usually regret it\", he wrote.\n\nWhy it matters for you: Good engineers work this way without AI too. Questions come before code, and small steps are easy to check.\n\nTakeaway: In your next project or machine coding round, write down the screens and edge cases before the first line of code.\n\nHave you ever thrown away a build and started fresh?\n\nSource: https://x.com/trq212/status/2132202069406994826\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "A former Claude Code engineer's advice for big projects with AI agents was saved 22,000+ times yesterday: don't one-shot it.\n\nThe idea to learn: [[spec first, mockup second, then build one piece at a time]].",
+  "title": "Nugget X261215"
+}
