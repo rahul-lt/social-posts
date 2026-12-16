@@ -5465,5 +5465,24 @@
       "primary": "https://x.com/trq212/status/2132202069406994826",
       "author": "@trq212"
     }
+  },
+  {
+    "id": "x261216",
+    "day": 0,
+    "slot": "12:00",
+    "style": "ours",
+    "theme": "light",
+    "pillar": "news",
+    "format": "x-news",
+    "card": {
+      "text": "GitHub pull requests now have an Artifacts tab for attaching proof of what a change does.\n\nThe idea to learn: show [[proof your change works]], not just the diff. Before-and-after screenshots on mobile and desktop are a good start."
+    },
+    "caption": "GitHub pull requests now have an Artifacts tab, a place to attach proof of what a change does.\n\nWhat happened: GitHub (@GHchangelog) announced pull request artifacts in public preview on 15 Dec. An artifact is a Markdown or HTML file attached to a pull request. Markdown ones can include images and videos, HTML ones can be interactive, and each can be tied to a specific commit. GitHub's examples include before-and-after screenshots of a UI change on desktop and mobile, and page load comparisons. You turn it on under Feature Preview.\n\nWhy it matters for you: As agents write more code, reviewers spend less time reading diffs and more time checking evidence. A screenshot of your change on a phone answers questions a diff can't.\n\nTakeaway: On your next pull request, even in a college project, attach before-and-after screenshots at mobile and desktop widths. \"How did you test this?\" is a common interview question, and this is a good first answer.\n\nWhat do you attach to your pull requests today?\n\nSource: https://x.com/GHchangelog/status/2132868349537263904\nhttps://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+    "publishAt": "2026-12-16T12:00:00+05:30",
+    "source": {
+      "tweet": "https://x.com/GHchangelog/status/2132868349537263904",
+      "primary": "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "author": "@GHchangelog"
+    }
   }
 ]
