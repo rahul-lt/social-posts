@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-12-17T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "OpenAI says its security model got code execution on a busy NGINX server in every test run, where a normal exploit failed every time.\n\nWhat happened: In a post by Dave Aitel, OpenAI (@OpenAI) described \"dynamic weird machine programming\". Instead of running a fixed script, GPT-6 Cyber reads the live server's memory and picks its next step while the exploit runs. Ikotas Labs found the NGINX HTTP/2 bug, and F5 has released fixes in NGINX 1.31.9 and 1.30.7.\n\nWhy it matters for you: The same post gives a web app example. A small SQL injection lets any logged-in user read part of the database. Password reset tokens sit in that database. Together, they hand over the admin account.\n\nTakeaway: Bugs combine. When an interviewer asks about SQL injection, talk about parameterised queries, and also about what an attacker could read next.\n\nWhich small bug in your own project would you fix first?\n\nSource: https://x.com/OpenAI/status/2132963443158511930\nhttps://openai.com/index/dynamic-weird-machine-programming/\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "OpenAI's security model got code execution on a busy NGINX server in every test run. A normal exploit failed every time.\n\nThe lesson for you: attackers [[chain small bugs]]. A minor SQL injection plus reset tokens stored in the database can hand over an admin account.",
+  "title": "Nugget X261217"
+}
