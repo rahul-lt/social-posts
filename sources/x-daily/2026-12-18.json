@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-18",
+  "picked": {
+    "url": "https://x.com/JimSproch/status/2133599570441740781",
+    "author": "@JimSproch",
+    "category": "devs",
+    "likes": 1380, "reposts": 259, "replies": 382, "bookmarks": 514,
+    "raw": 4454, "R": 1, "S": 1, "score": 4454,
+    "primary": "https://docs.github.com/en/billing/how-tos/set-up-budgets",
+    "note": "Author's own post: ~$12,000 charged + $25,000+ outstanding GitHub charges from AI agents (Claude Code, Codex) triggering CI builds on personal projects. GitHub docs: budgets only block usage when 'Stop usage when budget limit is reached' is ticked; usage beyond included compute is billed to payment method. Higher raw skipped: @eigenrobot '10,000 applications' (29,417; anonymous account, unnamed company, 'apparently', job-market topic ran 11-22), @suraj_sharma14 and @AskYoshik begging lists (farm), @Alphons63 guycoding and @nixon1t / @gitghxst (jokes/opinion, no news)."
+  },
+  "reserve": [
+    {"url": "https://x.com/addyosmani/status/2133626124265816114", "author": "@addyosmani", "category": "ai", "likes": 856, "reposts": 99, "replies": 61, "bookmarks": 1237, "score": 3772, "primary": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start", "note": "AI-native SDLC article; Claude Code merged PRs doubled June-Sept, reverts down 40%+. Not fact-checked yet."},
+    {"url": "https://x.com/IntCyberDigest/status/2133346685820551478", "author": "@IntCyberDigest", "category": "news", "likes": 1059, "reposts": 146, "replies": 33, "bookmarks": 195, "score": 1124, "S": 0.6, "note": "Gemini Titanium found 100+ zero-days in 48h, 140 Chromium flaws. Rewrite account; needs Google primary."},
+    {"url": "https://x.com/nextjs/status/2133509924525363627", "author": "@nextjs", "category": "frontend-wide", "likes": 569, "reposts": 66, "replies": 36, "bookmarks": 87, "score": 1019, "note": "Next.js 17 (early 2027) makes Turbopack the only bundler, removes webpack; Next.js 16 LTS extended to late 2028. First-party."},
+    {"url": "https://x.com/IntCyberDigest/status/2133558330643644681", "author": "@IntCyberDigest", "category": "news", "likes": 581, "reposts": 87, "replies": 24, "bookmarks": 110, "score": 643, "S": 0.6, "note": "Microsoft's own security scan caused Sunday's 18h+ Azure storage outage. Needs Microsoft primary."}
+  ]
+}

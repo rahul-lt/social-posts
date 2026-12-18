@@ -5503,5 +5503,24 @@
       "primary": "https://openai.com/index/dynamic-weird-machine-programming/",
       "author": "@OpenAI"
     }
+  },
+  {
+    "id": "x261218",
+    "day": 0,
+    "slot": "12:00",
+    "style": "ours",
+    "theme": "light",
+    "pillar": "news",
+    "format": "x-news",
+    "card": {
+      "text": "An engineer says his AI coding agents ran up $35,000+ in GitHub Actions bills on personal projects in a few weeks.\n\nThe lesson: every push can start a paid CI run. Set a [[budget with a hard stop]] before an agent can push code."
+    },
+    "caption": "An engineer says his AI coding agents ran up more than $35,000 in GitHub Actions charges on personal projects in a few weeks.\n\nWhat happened: Jim Sproch (@JimSproch) uses GitHub Actions for CI, and Claude Code and Codex to work on his projects. He thought he was paying about $150 a month for GitHub. Then he found about $12,000 already charged to his card and $25,000+ more outstanding. His agents had been triggering a huge number of CI builds.\n\nWhy it matters for you: An agent that pushes after every small fix starts a CI run each time. Usage beyond your plan's included amount is billed to the card on file. GitHub's docs say a budget only blocks usage if you tick \"Stop usage when budget limit is reached\". Otherwise you just get an email.\n\nTakeaway: Before an agent gets push access, set a small Actions budget under Budgets and alerts, with that box ticked.\n\nHave you checked your GitHub billing page this month?\n\nSource: https://x.com/JimSproch/status/2133599570441740781\nhttps://docs.github.com/en/billing/how-tos/set-up-budgets",
+    "publishAt": "2026-12-18T12:00:00+05:30",
+    "source": {
+      "tweet": "https://x.com/JimSproch/status/2133599570441740781",
+      "primary": "https://docs.github.com/en/billing/how-tos/set-up-budgets",
+      "author": "@JimSproch"
+    }
   }
 ]
