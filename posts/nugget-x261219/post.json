@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-12-19T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "Node.js 26.15.1 fixes a critical bug in JSON.parse() that could let an attacker run code on a server.\n\nWhat happened: The Node.js project (@nodejs) announced that every Node.js 26 release up to 26.15.0 is affected. When JSON.parse() rejects certain deeply nested, malformed JSON, it throws a SyntaxError as expected but leaves memory corrupted. An attacker who can send JSON to the app can crash it, and the security team reproduced a working code execution exploit. Node.js 22 and 24 are not affected. Tyler Nighswander reported it, working with Claude and Anthropic Research.\n\nWhy it matters for you: The advisory says \"Catching the error does not help.\" A try/catch around JSON.parse(), or a framework's JSON body parser, gives no protection. Your code can be correct while the runtime under it is not.\n\nTakeaway: Treat Node like any dependency. Run node --version, upgrade when a security release lands, and restart every Node process, including containers built from older images.\n\nDo you know which Node version your last project runs on?\n\nSource: https://x.com/nodejs/status/2133636197192810696\nhttps://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "Node.js 26 had a critical bug in JSON.parse(). Bad JSON from a request could crash the server or run an attacker's code.\n\nThe lesson: [[try/catch did not help]]. Only upgrading Node fixed it. Know which Node version your app runs.",
+  "title": "Nugget X261219"
+}

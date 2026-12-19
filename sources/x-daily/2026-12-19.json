@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-19",
+  "picked": {
+    "url": "https://x.com/nodejs/status/2133636197192810696",
+    "author": "@nodejs",
+    "category": "backend",
+    "likes": 7378, "reposts": 1945, "replies": 154, "bookmarks": 3778,
+    "raw": 19440, "R": 1, "S": 1, "score": 19440,
+    "primary": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+    "note": "Node.js 26.15.1 fixes critical memory corruption in JSON.parse (CVE-2026-143945), V8 14.6; Node 26 up to 26.15.0 and 27 alphas up to 27.0.0-alpha.0.3.0 affected, 22/24 not. DoS + reproduced RCE; try/catch and framework body parsers do not help. Reported by Tyler Nighswander with Claude and Anthropic Research. Supporting: @S1r1u5_ (Gemini red team, independent find). Higher raw skipped: @eladgil musings (134k, opinion, no news), @ClaudeDevs Claude Code long-sessions guide (102,872; agent-workflow topic ran 12-09 and 12-15, reserve)."
+  },
+  "reserve": [
+    {"url": "https://x.com/ClaudeDevs/status/2133677663692947473", "author": "@ClaudeDevs", "category": "ai", "likes": 19070, "reposts": 1757, "replies": 433, "bookmarks": 39278, "score": 102872, "note": "Claude Code deep dive on long sessions and repo setup. Skipped: agent-workflow topic covered 12-09 and 12-15. Not fact-checked."},
+    {"url": "https://x.com/GrahamHelton3/status/2133634107728957557", "author": "@GrahamHelton3", "credited": "@1Password", "category": "devs", "likes": 9395, "reposts": 1700, "replies": 300, "bookmarks": 6100, "score": 15717, "S": 0.6, "note": "1Password RCA summary: employee ran malware from a fake job interview coding challenge. Cluster: @TheHackersNews. Strong student angle (fake interview tasks). Primary RCA not fetched yet."},
+    {"url": "https://x.com/deedydas/status/2133975876870234409", "author": "@deedydas", "credited": "@AnthropicAI", "category": "news", "likes": 4971, "reposts": 716, "replies": 213, "bookmarks": 3035, "score": 13325, "R": 0.6, "note": "Anthropic released Rattle, a Rust-like formally verified language (github.com/anthropics/rattle). Many rewrite accounts. Not fact-checked."},
+    {"url": "https://x.com/typescript/status/2133681668548641192", "author": "@typescript", "category": "frontend", "likes": 2767, "reposts": 516, "replies": 42, "bookmarks": 388, "score": 4743, "note": "TypeScript 7.1 stable: content mappers, speed/memory gains, modular API, experimental WASM. Frontend pick; 7.1 RC already mentioned 12-06."}
+  ]
+}
