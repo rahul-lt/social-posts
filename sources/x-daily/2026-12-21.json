@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-21",
+  "picked": {
+    "url": "https://x.com/mark_k/status/2134565286804082987",
+    "author": "@mark_k",
+    "category": "devs",
+    "likes": 6496,
+    "reposts": 1181,
+    "replies": 236,
+    "bookmarks": 772,
+    "raw": 11346,
+    "R": 1,
+    "S": 0.6,
+    "score": 6808,
+    "note": "MIT + NO CLAUDE license (MITNC-1.0) by The Shop, repo created 19 Dec, 14.3k stars at check. Verified on the repo README + LICENSE (source-available, OSD section 5), opensource.org/osd and anthropic.com/news/expanding-safeguards-ai-research (18 Dec). Cluster best 14,962. Lead tweet chosen over @dummerspast39 (24,937 raw) because that one adds unverified adoption claims.",
+    "primary": "https://github.com/the-shop/mitnc",
+    "cluster": [
+      "https://x.com/dummerspast39/status/2134432173461582298",
+      "https://x.com/DavidFSWD/status/2134446344555401542",
+      "https://x.com/KalshiAI/status/2134380391872057580",
+      "https://x.com/esrtweet/status/2134712123255033977"
+    ],
+    "clusterScore": 14962,
+    "postId": "x261221",
+    "publishAt": "2026-12-21T12:00:00+05:30"
+  },
+  "reserve": [
+    {
+      "url": "https://x.com/dummerspast39/status/2134654183387136052",
+      "author": "@dummerspast39",
+      "category": "news",
+      "likes": 11432,
+      "reposts": 880,
+      "replies": 165,
+      "bookmarks": 1853,
+      "raw": 17558,
+      "R": 1,
+      "S": 0.6,
+      "score": 10535,
+      "note": "'No Thanks' PR on Anthropic's Rattle repo deletes 13,271,239 lines; 'most liked PR' claim. Not fact-checked."
+    },
+    {
+      "url": "https://x.com/addyosmani/status/2134453729986560380",
+      "author": "@addyosmani",
+      "category": "ai",
+      "likes": 1245,
+      "reposts": 146,
+      "replies": 155,
+      "bookmarks": 1900,
+      "raw": 5957,
+      "R": 1,
+      "S": 1,
+      "score": 5957,
+      "note": "Claude Code Stop hook that runs tests before the agent says it is done. Not fact-checked."
+    },
+    {
+      "url": "https://x.com/zeeg/status/2134360917555200122",
+      "author": "@zeeg",
+      "category": "devs",
+      "likes": 1706,
+      "reposts": 80,
+      "replies": 384,
+      "bookmarks": 235,
+      "raw": 3872,
+      "R": 1,
+      "S": 1,
+      "score": 3872,
+      "note": "Opinion: is anyone building anything that isn't a toy with LLMs. Discussion post, no news."
+    },
+    {
+      "url": "https://x.com/sebmck/status/2134510729021870467",
+      "author": "@sebmck",
+      "category": "frontend",
+      "likes": 1781,
+      "reposts": 142,
+      "replies": 67,
+      "bookmarks": 516,
+      "raw": 3365,
+      "R": 1,
+      "S": 1,
+      "score": 3365,
+      "note": "React patch: claims up to 40% less memory, 20x faster row updates, 4x faster interrupted renders. Frontend reserve. Not fact-checked."
+    }
+  ]
+}

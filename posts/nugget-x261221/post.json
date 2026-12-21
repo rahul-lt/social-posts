@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-12-21T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "A new software license called \"MIT + NO CLAUDE\" gives everyone MIT-style rights to code, except Anthropic, the company behind Claude.\n\nWhat happened: The Shop published it on GitHub on 19 December, and it has passed 14,000 stars. Mark Kretschmann (@mark_k) shared it on X. It responds to Anthropic's 18 December announcement that its next Opus model will block work on LLM pretraining, while its internal research models don't have those limits. Anthropic says work on non-LLM models isn't targeted.\n\nWhy it matters for you: This license is not open source, and its own README says so. The Open Source Definition says a license \"must not discriminate against any person or group of persons.\" The README calls it source-available.\n\nTakeaway: If an interviewer asks about open source, explain that seeing code on GitHub doesn't mean you can use it freely. The LICENSE file decides. No license file usually means no permission to reuse.\n\nHave you ever checked the license of a package before installing it?\n\nSource: https://x.com/mark_k/status/2134565286804082987\nhttps://github.com/the-shop/mitnc\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "A new license, \"MIT + NO CLAUDE\", lets everyone use your code except one company: Anthropic. 14,000+ GitHub stars in 2 days.\n\nThe idea to learn: public code is not always open source. [[Read the LICENSE file]] before you use a repo.",
+  "title": "Nugget X261221"
+}
