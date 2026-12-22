@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-22",
+  "picked": {
+    "url": "https://x.com/mark_k/status/2134987138684899572",
+    "author": "@mark_k",
+    "category": "devs",
+    "likes": 6336,
+    "reposts": 422,
+    "replies": 374,
+    "bookmarks": 8015,
+    "raw": 24706,
+    "R": 1,
+    "S": 0.6,
+    "score": 14824,
+    "note": "Google Cloud open-sourced SpannerCG (code-graph indexer + MCP tool) on 19 Dec. Verified on the Google Cloud blog: agents spend 40-60% of turns and tokens searching for code; up to 50% fewer tokens and 65% fewer tool calls in Google's internal A/B tests. Skipped above it: OpenAI 'agents wedding/daughter' experiment (@Kalshi raw 63,017, x0.36 = 22,686): no first-party OpenAI page found, only aggregator accounts.",
+    "primary": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "postId": "x261222",
+    "publishAt": "2026-12-22T12:00:00+05:30"
+  },
+  "reserve": [
+    {
+      "url": "https://x.com/Diyi_Yang/status/2134724432212209736",
+      "author": "@Diyi_Yang",
+      "category": "devs",
+      "likes": 3489, "reposts": 550, "replies": 162, "bookmarks": 3968,
+      "raw": 13173, "R": 1, "S": 1, "score": 13173,
+      "note": "Stanford CS329Z Engineering AI Agents: slides, recordings, homework public. Course page cs329z.stanford.edu checked (Fall 2026, instructors Diyi Yang, Michael Ryan, John Yang)."
+    },
+    {
+      "url": "https://x.com/antigravity/status/2134741051776565532",
+      "author": "@antigravity",
+      "category": "ai",
+      "likes": 4915, "reposts": 289, "replies": 192, "bookmarks": 1200,
+      "raw": 8661, "R": 1, "S": 1, "score": 8661,
+      "note": "5 Antigravity UI updates; cluster with Antigravity iOS/Android launch (@alexmichael, @StatsWire). Not fact-checked."
+    },
+    {
+      "url": "https://x.com/IntCyberDigest/status/2134865191955272162",
+      "author": "@IntCyberDigest",
+      "category": "news",
+      "likes": 3124, "reposts": 387, "replies": 60, "bookmarks": 1250,
+      "raw": 6638, "R": 1, "S": 0.6, "score": 3983,
+      "note": "Developer says GPT-6.3 Astra recovered a BitLocker key after a BIOS reset wiped Secure Boot settings. Not fact-checked."
+    },
+    {
+      "url": "https://x.com/TheHackersNews/status/2134992924970770553",
+      "author": "@TheHackersNews",
+      "category": "devs",
+      "likes": 498, "reposts": 203, "replies": 111, "bookmarks": 247,
+      "raw": 1842, "R": 1, "S": 1, "score": 1842,
+      "note": "~5,000 fake agent skills on skills.sh push password-stealing malware via Claude Code/Cursor/Codex. Not fact-checked."
+    }
+  ]
+}

@@ -5560,5 +5560,24 @@
       "primary": "https://github.com/the-shop/mitnc",
       "author": "@mark_k"
     }
+  },
+  {
+    "id": "x261222",
+    "day": 0,
+    "slot": "12:00",
+    "style": "ours",
+    "theme": "light",
+    "pillar": "news",
+    "format": "x-news",
+    "card": {
+      "text": "Google says AI coding agents often spend 40% to 60% of their tokens just searching for the right code.\n\nThe idea to learn: before you change a function, find [[every place that calls it]]. Tools that map your code beat reading file after file."
+    },
+    "caption": "Google says AI coding agents often spend 40% to 60% of their tokens just searching for the right code.\n\nWhat happened: On 19 December Google Cloud open-sourced SpannerCG, a tool that builds a graph of a codebase: its functions and who calls them. Agents like Claude Code and Codex query it over MCP instead of running grep and reading whole files. In Google's own tests, agents used up to 50% fewer tokens and up to 65% fewer tool calls. Mark Kretschmann (@mark_k) shared it on X.\n\nWhy it matters for you: Files an agent reads early are sent again on every later turn, so extra reading keeps costing. A precise lookup, like \"Find All References\" in VS Code, beats scrolling through files.\n\nTakeaway: Before you edit a function, check every caller and the tests that cover it. Engineers call this the blast radius of a change. Mention it when asked how you would fix a bug safely.\n\nHow do you find where a function is used in a big project?\n\nSource: https://x.com/mark_k/status/2134987138684899572\nhttps://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "publishAt": "2026-12-22T12:00:00+05:30",
+    "source": {
+      "tweet": "https://x.com/mark_k/status/2134987138684899572",
+      "primary": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "author": "@mark_k"
+    }
   }
 ]
