@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-28",
+  "picked": {
+    "url": "https://x.com/NuaViso/status/2137018966136500274",
+    "author": "@NuaViso",
+    "category": "devs",
+    "likes": 12854,
+    "reposts": 2280,
+    "replies": 249,
+    "bookmarks": 13694,
+    "raw": 45798,
+    "R": 1,
+    "S": 0.6,
+    "score": 27479,
+    "note": "Android developer verification global rollout. Verified on Google's 19 Nov 2026 blog post plus the FAQ and limited-distribution guide. Cluster: @NuaViso second post (raw 26,257), @sysxplore (3,319), @antiyro (1,823). @sysxplore's '27 January 02:00 UTC' was not found on Google's pages, so not used.",
+    "primary": "https://developer.android.com/blog/posts/android-developer-verification-2027",
+    "postId": "x261228",
+    "publishAt": "2026-12-28T12:00:00+05:30"
+  },
+  "reserve": [
+    {
+      "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+      "author": "@OfficialLoganK",
+      "category": "devs",
+      "likes": 8721,
+      "reposts": 679,
+      "replies": 643,
+      "bookmarks": 1429,
+      "raw": 15509,
+      "R": 1,
+      "S": 1,
+      "score": 15509,
+      "note": "Google AI Studio will accept free deploys from any coding agent. Early access only, not launched. Not fact-checked."
+    },
+    {
+      "url": "https://x.com/theo/status/2136900444899205232",
+      "author": "@theo",
+      "category": "ai",
+      "likes": 4058,
+      "reposts": 153,
+      "replies": 321,
+      "bookmarks": 1285,
+      "raw": 8218,
+      "R": 1,
+      "S": 1,
+      "score": 8218,
+      "note": "Opinion: stock Claude Code/Codex/Antigravity with about 6 skills beats elaborate custom setups. Opinion, not news."
+    },
+    {
+      "url": "https://x.com/KalshiAI/status/2136966410853306471",
+      "author": "@KalshiAI",
+      "category": "backend",
+      "likes": 3746,
+      "reposts": 206,
+      "replies": 31,
+      "bookmarks": 1352,
+      "raw": 6986,
+      "R": 1,
+      "S": 0.6,
+      "score": 4192,
+      "note": "Antigravity turns a prompt into a hosted app with URL, database and Google Sign-In. Rewrite account; find Google's page first. Not fact-checked."
+    },
+    {
+      "url": "https://x.com/alex_verem/status/2137141195671478284",
+      "author": "@alex_verem",
+      "category": "backend",
+      "likes": 2218,
+      "reposts": 181,
+      "replies": 48,
+      "bookmarks": 1832,
+      "raw": 6436,
+      "R": 1,
+      "S": 0.6,
+      "score": 3862,
+      "note": "Telegram open-sourced a 34 MB on-device speech-to-text model, 75 languages. Rewrite account. Not fact-checked."
+    }
+  ]
+}

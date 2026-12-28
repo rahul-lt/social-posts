@@ -5579,5 +5579,24 @@
       "primary": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
       "author": "@mark_k"
     }
+  },
+  {
+    "id": "x261228",
+    "day": 0,
+    "slot": "12:00",
+    "style": "ours",
+    "theme": "light",
+    "pillar": "news",
+    "format": "x-news",
+    "card": {
+      "text": "Google starts rolling out developer checks for Android apps worldwide in January, including apps outside the Play Store.\n\nThe idea to learn: an app's identity is its package name plus its [[signing key]]. Students can share apps with up to 50 devices for free, no government ID."
+    },
+    "caption": "From January 2027, Google starts rolling out Android developer verification worldwide, and it covers apps shared outside the Play Store too.\n\nWhat happened: A post by Nua (@NuaViso) about the change was viewed 930,000+ times. Google's own blog says the rollout begins with seven distributors, including Google Play and Galaxy Store. It then expands over several months to every installation source on certified Android devices. Apps from unverified developers can still be installed through ADB or an \"advanced flow\" with a one-day wait.\n\nWhy it matters for you: If you send your project APK to friends, plan for this. Google has a free limited distribution account for students and hobbyists. It needs no government ID and lets you share apps with up to 50 devices.\n\nTakeaway: Registration links your package name to your signing key. If an interviewer asks why APKs are signed, say this: the signature shows an update comes from the same developer. Back up that key.\n\nHave you ever shared an APK outside the Play Store?\n\nSource: https://x.com/NuaViso/status/2137018966136500274\nhttps://developer.android.com/blog/posts/android-developer-verification-2027",
+    "publishAt": "2026-12-28T12:00:00+05:30",
+    "source": {
+      "tweet": "https://x.com/NuaViso/status/2137018966136500274",
+      "primary": "https://developer.android.com/blog/posts/android-developer-verification-2027",
+      "author": "@NuaViso"
+    }
   }
 ]
