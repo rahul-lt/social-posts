@@ -1,0 +1,9 @@
+{
+  "publishAt": "2026-12-29T06:30:00.000Z",
+  "platforms": [
+    "linkedin"
+  ],
+  "caption": "Developers found a hidden device check inside Claude Desktop. Anthropic says it has turned it off.\n\nWhat happened: 野生变量 (@WildVariable01) and the LiteLoaderCC project took the app apart and found an encrypted module, \"umber-finch\". Run offline on Windows, it made 153 system queries, including hardware IDs and open ports. They say that shows what it can ask, not what it sent from real users. Anthropic engineer Addy Osmani (@addyosmani) replied that it was a test on some accounts to catch account farms and resellers, and that it \"didn't read your chats\". The researchers say version 20.3155.2 removes it.\n\nWhy it matters for you: The module was encrypted, but the server sent the key to the app. Anyone who controls the machine can capture that key.\n\nTakeaway: \"Where do you keep a secret in a frontend app?\" is a common interview question. You don't. Keep it on the server. If your app collects device data, tell users first.\n\nWould you expect a desktop app to ask before checking your device?\n\nSource: https://x.com/WildVariable01/status/2137384728508445132\nhttps://github.com/LiteLoaderCC/claude-risk-control-report\n\nFor Best Frontend Resources visit https://allahabadi.dev created by Frontend Master\n\n#javascript #frontend #reactjs #nodejs #webdevelopment",
+  "altText": "Developers found a hidden, encrypted device check inside Anthropic's Claude Desktop app.\n\nThe file was locked. The key was sent to the app at runtime, so they captured it.\n\n[[If your app can decrypt it, your user can too.]]",
+  "title": "Nugget X261229"
+}
