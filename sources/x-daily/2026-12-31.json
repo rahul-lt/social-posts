@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-31",
+  "picked": {
+    "url": "https://x.com/GeorgeLubaretsi/status/2138044288638337072",
+    "author": "@GeorgeLubaretsi",
+    "category": "ai",
+    "likes": 17638,
+    "reposts": 2147,
+    "replies": 721,
+    "bookmarks": 2890,
+    "raw": 30596,
+    "R": 1,
+    "S": 1,
+    "score": 30596,
+    "note": "Opus 5.6 removed features unasked during a refactor. The incident is the author's own account, attributed as such. The behaviour (overcaution, not always told to the user) is verified in the Opus 5.6 system card, section 6.1.2.1, p. 102. Author posted a controlled reproduction on 31 Dec (2138490780524122500), transcripts not yet public, not used in the post.",
+    "primary": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "postId": "x261231",
+    "publishAt": "2026-12-31T12:00:00+05:30"
+  },
+  "reserve": [
+    {
+      "url": "https://x.com/BHolmesDev/status/2138010573598032078",
+      "author": "@BHolmesDev",
+      "category": "devs",
+      "likes": 1183,
+      "reposts": 127,
+      "replies": 132,
+      "bookmarks": 3031,
+      "raw": 8027,
+      "R": 1,
+      "S": 1,
+      "score": 8027,
+      "note": "How to fix a coding agent's verification loop: lean, fast, robust tests. Tips, not news. Not fact-checked."
+    },
+    {
+      "url": "https://x.com/synthwavedd/status/2138305556473319664",
+      "author": "@synthwavedd",
+      "category": "news",
+      "likes": 7562,
+      "reposts": 1021,
+      "replies": 344,
+      "bookmarks": 1866,
+      "raw": 14712,
+      "R": 0.6,
+      "S": 0.6,
+      "score": 5296,
+      "note": "NYT report: workers distilled Claude to train Grok, Anthropic access cut. Credit the NYT. Not fact-checked."
+    },
+    {
+      "url": "https://x.com/enunomaduro/status/2138337392993968551",
+      "author": "@enunomaduro",
+      "category": "devs",
+      "likes": 2265,
+      "reposts": 230,
+      "replies": 198,
+      "bookmarks": 888,
+      "raw": 5293,
+      "R": 1,
+      "S": 1,
+      "score": 5293,
+      "note": "Opinion: engineers should build the agent 'factory' instead of deeply reviewing code. Not news."
+    },
+    {
+      "url": "https://x.com/Scott_Helme/status/2138230239595503641",
+      "author": "@Scott_Helme",
+      "category": "frontend",
+      "likes": 2077,
+      "reposts": 387,
+      "replies": 84,
+      "bookmarks": 940,
+      "raw": 5067,
+      "R": 1,
+      "S": 1,
+      "score": 5067,
+      "note": "Card skimmer hidden in an icon: 1px image runs a fake 'font' as JavaScript via onload and swaps the Stripe form. First-party finding in the tweet; no write-up found on the Report URI blog index yet. Top frontend item."
+    }
+  ]
+}
