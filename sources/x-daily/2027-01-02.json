@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-02",
+  "picked": {
+    "url": "https://x.com/thsottiaux/status/2138705110570336332",
+    "author": "@thsottiaux",
+    "category": "ai",
+    "likes": 13708,
+    "reposts": 1599,
+    "replies": 1790,
+    "bookmarks": 3006,
+    "raw": 30078,
+    "R": 1,
+    "S": 1,
+    "score": 30078,
+    "note": "Codex app sent local Git diffs to OpenAI with analytics off, since June. Verified in the lead tweet (OpenAI's own statement) and openai/codex issue #71902 (reporter's controlled test).",
+    "primary": "https://github.com/openai/codex/issues/71902",
+    "postId": "x270102",
+    "publishAt": "2027-01-02T12:00:00+05:30"
+  },
+  "reserve": [
+    {
+      "url": "https://x.com/ns123abc/status/2138855677338542421",
+      "author": "@ns123abc",
+      "category": "news",
+      "likes": 16534,
+      "reposts": 3781,
+      "replies": 639,
+      "bookmarks": 4588,
+      "raw": 35828,
+      "R": 1,
+      "S": 0.6,
+      "score": 21497,
+      "note": "Anthropic shared Claude chat titles and some mobile location data with fraud-detection vendor Sift, June 2024 to Dec 2026. Rewrite account; find Anthropic's own support page disclosure. Not fact-checked."
+    },
+    {
+      "url": "https://x.com/mattpocockuk/status/2138921198729719829",
+      "author": "@mattpocockuk",
+      "category": "devs",
+      "likes": 4368,
+      "reposts": 276,
+      "replies": 217,
+      "bookmarks": 7086,
+      "raw": 19960,
+      "R": 1,
+      "S": 1,
+      "score": 19960,
+      "note": "7 things he tried on leave: formal verification, property testing, spec-driven development. Opinion, not news."
+    },
+    {
+      "url": "https://x.com/colinhacks/status/2138983638352187605",
+      "author": "@colinhacks",
+      "category": "backend",
+      "likes": 1785,
+      "reposts": 122,
+      "replies": 44,
+      "bookmarks": 2609,
+      "raw": 7423,
+      "R": 1,
+      "S": 1,
+      "score": 7423,
+      "note": "dbdeslop.com: 33 rules for schema modeling, migration safety and query performance, plus ORM packs. Author's own launch. Not fact-checked."
+    },
+    {
+      "url": "https://x.com/rauchg/status/2138745027358831032",
+      "author": "@rauchg",
+      "category": "frontend-wide",
+      "likes": 5333,
+      "reposts": 267,
+      "replies": 211,
+      "bookmarks": 397,
+      "raw": 7505,
+      "R": 0.6,
+      "S": 1,
+      "score": 4503,
+      "note": "Grok 5 beta: pre-release tester says it is good at frontend, animation, WebGPU. Top frontend-query item; really a model review. Not fact-checked."
+    }
+  ]
+}
